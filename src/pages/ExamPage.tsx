@@ -22,7 +22,7 @@ import {
   submitMockExamResponse,
   type MockExamSession,
 } from '../utils/mockExamEngine';
-import { buildQuizChoices, type QuizChoice } from '../utils/resolveQuestion';
+import { buildQuizChoices, getEffectiveRepresentative, type QuizChoice } from '../utils/resolveQuestion';
 import {
   createSpeechRecognizer,
   isSttSupported,
@@ -238,8 +238,9 @@ export function ExamPage() {
     if (quizScope === '6520') pool = resolvedQuestions.filter((q) => q.is6520);
     if (quizScope === 'mistakes') pool = resolvedQuestions.filter((q) => state.mistakes.includes(q.id));
     if (quizScope === 'bookmarks') pool = resolvedQuestions.filter((q) => state.bookmarks.includes(q.id));
-    // Exclude Q29 (US Rep) when user hasn't entered a custom rep name so quiz options stay factual
-    pool = pool.filter((q) => q.dynamicType !== 'us_representative' || state.settings.representativeName.trim().length > 0);
+    // Exclude Q29 (US Rep) when neither a custom nor default rep is available so quiz options stay factual
+    const hasEffectiveRep = getEffectiveRepresentative(state.settings).name.length > 0;
+    pool = pool.filter((q) => q.dynamicType !== 'us_representative' || hasEffectiveRep);
     const shuffled = [...pool].sort(() => Math.random() - 0.5);
     const count = quizLength === 0 ? shuffled.length : Math.min(quizLength, shuffled.length);
     const deck = shuffled.slice(0, count).map((q) => ({

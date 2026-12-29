@@ -93,6 +93,7 @@ export function SettingsPage() {
   };
 
   const ov = state.settings.officialOverrides;
+  const defaultRep = activeJurisdiction.defaultRepresentative?.trim() ?? '';
 
   return (
     <div className="flex flex-col gap-5 max-w-3xl">
@@ -129,9 +130,13 @@ export function SettingsPage() {
             {isUiZh ? 'Q29 你的聯邦眾議員姓名（U.S. Representative）' : 'Q29 Your U.S. Representative'}
           </label>
           <span id="rep-hint" className="text-xs" style={{ color: 'var(--text-secondary)' }}>
-            {isUiZh
-              ? `眾議員依郵遞區號選區不同，請至 house.gov 查詢後填入儲存。`
-              : 'Varies by ZIP code. Look up your district on house.gov and save here.'}{' '}
+            {defaultRep
+              ? isUiZh
+                ? `目前預設：${defaultRep}（留空即使用預設）。眾議員依郵遞區號選區不同，可至 house.gov 查詢後自行修改。`
+                : `Default for ${activeJurisdiction.nameEn}: ${defaultRep} (leave blank to use default). Look up your ZIP district on house.gov to customize.`
+              : isUiZh
+                ? `眾議員依郵遞區號選區不同，請至 house.gov 查詢後填入儲存。`
+                : 'Varies by ZIP code. Look up your district on house.gov and save here.'}{' '}
             <a
               href={officialsData.officialLinks.house}
               target="_blank"
@@ -149,7 +154,7 @@ export function SettingsPage() {
             aria-describedby="rep-hint"
             value={state.settings.representativeName}
             onChange={(e) => updateSettings({ representativeName: e.target.value })}
-            placeholder={isUiZh ? '例如：Alexandria Ocasio-Cortez' : 'e.g., Alexandria Ocasio-Cortez'}
+            placeholder={defaultRep || (isUiZh ? '例如：Grace Meng' : 'e.g., Grace Meng')}
             className="input-field w-full text-sm sm:text-base"
             lang="en"
           />

@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 import { StateSelector } from '../components/StateSelector';
 import { useApp } from '../context/AppContext';
-import { officialsData } from '../utils/resolveQuestion';
+import { getEffectiveRepresentative, officialsData } from '../utils/resolveQuestion';
 
 export function HomePage() {
   const {
@@ -46,6 +46,7 @@ export function HomePage() {
   const govQ = resolvedQuestions.find((q) => q.id === 61);
   const capQ = resolvedQuestions.find((q) => q.id === 62);
   const senQ = resolvedQuestions.find((q) => q.id === 23);
+  const effectiveRep = getEffectiveRepresentative(state.settings);
 
   return (
     <div className="flex flex-col gap-6">
@@ -336,7 +337,7 @@ export function HomePage() {
             </dt>
             <dd className="m-0 flex flex-wrap items-center justify-between gap-2">
               <span className="font-semibold" lang="en">
-                {state.settings.representativeName.trim() || (isUiZh ? '尚未填寫' : 'Not set yet')}
+                {effectiveRep.name || (isUiZh ? '尚未填寫' : 'Not set yet')}
               </span>
               <button
                 type="button"
@@ -344,7 +345,7 @@ export function HomePage() {
                 className="text-xs font-semibold underline underline-offset-2"
                 style={{ color: 'var(--color-primary)' }}
               >
-                {isUiZh ? '前往填寫' : 'Edit'}
+                {effectiveRep.name ? (isUiZh ? '修改' : 'Edit') : (isUiZh ? '前往填寫' : 'Set')}
               </button>
             </dd>
           </div>

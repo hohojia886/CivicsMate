@@ -66,7 +66,7 @@
     { "code": "NH", "nameEn": "New Hampshire", "nameZh": "新罕布夏州", "type": "state", "capitalEn": "Concord", "capitalZh": "康科德（Concord）", "governor": "Kelly Ayotte", "senators": ["Jeanne Shaheen", "Maggie Hassan"] },
     { "code": "NJ", "nameEn": "New Jersey", "nameZh": "紐澤西州", "type": "state", "capitalEn": "Trenton", "capitalZh": "川頓（Trenton）", "governor": "Mikie Sherrill", "senators": ["Cory Booker", "Andy Kim"] },
     { "code": "NM", "nameEn": "New Mexico", "nameZh": "新墨西哥州", "type": "state", "capitalEn": "Santa Fe", "capitalZh": "聖塔菲（Santa Fe）", "governor": "Michelle Lujan Grisham", "senators": ["Martin Heinrich", "Ben Ray Luján"] },
-    { "code": "NY", "nameEn": "New York", "nameZh": "紐約州", "type": "state", "capitalEn": "Albany", "capitalZh": "奧爾巴尼（Albany）", "governor": "Kathy Hochul", "senators": ["Chuck Schumer", "Kirsten Gillibrand"] },
+    { "code": "NY", "nameEn": "New York", "nameZh": "紐約州", "type": "state", "capitalEn": "Albany", "capitalZh": "奧爾巴尼（Albany）", "governor": "Kathy Hochul", "senators": ["Chuck Schumer", "Kirsten Gillibrand"], "defaultRepresentative": "Grace Meng" },
     { "code": "NC", "nameEn": "North Carolina", "nameZh": "北卡羅來納州", "type": "state", "capitalEn": "Raleigh", "capitalZh": "羅利（Raleigh）", "governor": "Josh Stein", "senators": ["Thom Tillis", "Ted Budd"] },
     { "code": "ND", "nameEn": "North Dakota", "nameZh": "北達科他州", "type": "state", "capitalEn": "Bismarck", "capitalZh": "俾斯麥（Bismarck）", "governor": "Kelly Armstrong", "senators": ["John Hoeven", "Kevin Cramer"] },
     { "code": "MP", "nameEn": "Northern Mariana Islands", "nameZh": "北馬利安納群島", "type": "territory", "capitalEn": "Saipan", "capitalZh": "塞班島（Saipan）", "governor": "David M. Apatang", "senators": [] },

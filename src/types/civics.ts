@@ -71,6 +71,7 @@ export interface Jurisdiction {
   governorNoteEn?: string;
   governorNoteZh?: string;
   senators: string[];
+  defaultRepresentative?: string;
 }
 
 export interface OfficialsDataset {

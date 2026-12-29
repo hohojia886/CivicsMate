@@ -87,6 +87,7 @@ describe('Officials dataset (2026-12-29, default NY)', () => {
     expect(ny.capitalEn).toBe('Albany');
     expect(ny.governor).toBe('Kathy Hochul');
     expect(ny.senators).toEqual(['Chuck Schumer', 'Kirsten Gillibrand']);
+    expect(ny.defaultRepresentative).toBe('Grace Meng');
   });
 
   it('contains all 56 jurisdictions (50 states + DC + 5 territories)', () => {

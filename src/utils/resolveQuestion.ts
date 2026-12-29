@@ -17,6 +17,21 @@ export function getJurisdiction(code: string): Jurisdiction {
   );
 }
 
+export function getEffectiveRepresentative(
+  settings: Pick<UserSettings, 'jurisdictionCode' | 'representativeName'>
+): { name: string; isCustom: boolean } {
+  const custom = settings.representativeName.trim();
+  if (custom) {
+    return { name: custom, isCustom: true };
+  }
+  const j = getJurisdiction(settings.jurisdictionCode);
+  const fallback = j.defaultRepresentative?.trim() ?? '';
+  if (fallback) {
+    return { name: fallback, isCustom: false };
+  }
+  return { name: '', isCustom: false };
+}
+
 function buildNameVariants(fullName: string): string[] {
   const cleaned = fullName.trim();
   if (!cleaned) return [];
@@ -43,7 +58,7 @@ export function resolveQuestion(
 ): ResolvedQuestion {
   const j = getJurisdiction(settings.jurisdictionCode);
   const ov = settings.officialOverrides ?? {};
-  const rep = settings.representativeName.trim();
+  const effectiveRep = getEffectiveRepresentative(settings);
 
   if (!question.dynamicType) {
     return {
@@ -137,8 +152,8 @@ export function resolveQuestion(
         resolvedAnswersEn: [officialsData.federal.houseSpeaker.primary],
         resolvedAnswersZh: [officialsData.federal.houseSpeaker.zh],
         acceptedMatchStrings: officialsData.federal.houseSpeaker.accepted,
-        resolvedNoteEn: `Verified ${officialsData.lastUpdated}. Remember: 120th Congress convenes Jan 3, 2027.`,
-        resolvedNoteZh: `資料驗證日期：${officialsData.lastUpdated}。提醒：第 120 屆國會於 2027/1/3 就任，面試前請再次確認。`,
+        resolvedNoteEn: `Verified ${officialsData.lastUpdated} (119th Congress incumbent). Note: Democrats won the 120th House majority and nominated Hakeem Jeffries for the Jan 3, 2027 Speaker vote—verify on USCIS Test Updates or override in Settings after Jan 3, 2027.`,
+        resolvedNoteZh: `資料驗證日期：${officialsData.lastUpdated}（第 119 屆國會現任）。注意：民主黨贏得第 120 屆眾議院多數並已提名 Hakeem Jeffries，預計於 2027/1/3 改選就任；若面試在 2027/1/3 之後，請確認 USCIS 更新或至「設定」覆寫。`,
         isCustomOverridden: false,
         officialLookupUrl: officialsData.officialLinks.testUpdates,
         dynamicLabelEn: 'Federal Officeholder',
@@ -315,15 +330,33 @@ export function resolveQuestion(
       };
     }
     case 'us_representative': {
-      if (rep) {
+      if (effectiveRep.name && effectiveRep.isCustom) {
         return {
           ...question,
-          resolvedAnswersEn: [rep],
-          resolvedAnswersZh: [`${rep}（${j.nameZh}／你的選區）`],
-          acceptedMatchStrings: buildNameVariants(rep),
+          resolvedAnswersEn: [effectiveRep.name],
+          resolvedAnswersZh: [`${effectiveRep.name}（${j.nameZh}／你的選區）`],
+          acceptedMatchStrings: buildNameVariants(effectiveRep.name),
           resolvedNoteEn: 'Saved from your local Settings. Verify your ZIP district on house.gov.',
           resolvedNoteZh: '已套用你在本機設定儲存的眾議員姓名。可隨時至 house.gov 以郵遞區號確認。',
           isCustomOverridden: true,
+          officialLookupUrl: officialsData.officialLinks.house,
+          dynamicLabelEn: j.nameEn,
+          dynamicLabelZh: j.nameZh,
+        };
+      }
+      if (effectiveRep.name) {
+        return {
+          ...question,
+          resolvedAnswersEn: [effectiveRep.name],
+          resolvedAnswersZh: [
+            effectiveRep.name === 'Grace Meng'
+              ? 'Grace Meng（孟昭文，紐約州預設 · NY-06）'
+              : `${effectiveRep.name}（${j.nameZh}預設）`,
+          ],
+          acceptedMatchStrings: buildNameVariants(effectiveRep.name),
+          resolvedNoteEn: `Default for ${j.nameEn}: ${effectiveRep.name} (re-elected Nov 2026 for the 120th Congress). Representatives vary by ZIP code—verify yours on house.gov and customize in Settings if needed.`,
+          resolvedNoteZh: `目前預設為${j.nameZh}眾議員 ${effectiveRep.name}（NY-06 選區，2026 年已勝選連任第 120 屆國會）。眾議員依郵遞區號不同，可至 house.gov 查詢並在「設定」自行修改。`,
+          isCustomOverridden: false,
           officialLookupUrl: officialsData.officialLinks.house,
           dynamicLabelEn: j.nameEn,
           dynamicLabelZh: j.nameZh,
@@ -466,6 +499,15 @@ export function buildQuizChoices(
           { en: officialsData.federal.houseSpeaker.primary, zh: officialsData.federal.houseSpeaker.zh },
         ].filter((d) => !resolved.resolvedAnswersEn.some((a) => a.toLowerCase().includes(d.en.toLowerCase())));
         break;
+      case 'us_representative': {
+        correctZh = correctEn;
+        const used = new Set(resolved.resolvedAnswersEn.map((s) => s.toLowerCase()));
+        const pool = others.flatMap((s) =>
+          s.senators.map((name) => ({ en: name, zh: name }))
+        );
+        distractors = shuffle(pool.filter((item) => !used.has(item.en.toLowerCase()))).slice(0, 3);
+        break;
+      }
       default: {
         const extra = pickOthers(3);
         distractors = extra.map((s) => ({
