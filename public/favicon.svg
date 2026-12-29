@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="CivicsMate emblem">
+  <rect width="128" height="128" rx="28" fill="#14284B" />
+  <path
+    d="M64 18 L99 30 L99 63 C99 84 84 101 64 111 C44 101 29 84 29 63 L29 30 Z"
+    fill="#1E3A6D"
+    stroke="#FAF8F4"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M64 36 L69.8 50.2 L85 51.3 L73.4 61.1 L77 76 L64 67.8 L51 76 L54.6 61.1 L43 51.3 L58.2 50.2 Z"
+    fill="#FAF8F4"
+  />
+  <rect x="40" y="84" width="48" height="6" rx="3" fill="#A62639" />
+  <rect x="46" y="93" width="36" height="4" rx="2" fill="#FAF8F4" opacity="0.9" />
+</svg>

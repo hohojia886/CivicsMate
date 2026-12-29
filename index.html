@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      (function () {
+        var meta = document.querySelector('meta[name="color-scheme"]');
+        if (!meta) return;
+        try {
+          var saved = localStorage.getItem('civicsmate:color-scheme');
+          meta.content = saved === 'light' || saved === 'dark' ? saved : 'light dark';
+        } catch (e) {
+          meta.content = 'light dark';
+        }
+      })();
+    </script>
+    <meta name="theme-color" content="#14284B" />
+    <meta
+      name="description"
+      content="CivicsMate — 依據 USCIS 最新 2025 版 128 題官方公民考題打造的互動備考網站，支援學習模式、擬真口試、四選一測驗、65/20 特別考題、英文讀寫與離線 PWA 使用。"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Noto+Sans+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>CivicsMate — 2025 美國公民考試備考</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

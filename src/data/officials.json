@@ -1,0 +1,92 @@
+{
+  "lastUpdated": "2026-12-29",
+  "defaultJurisdictionCode": "NY",
+  "transitionNoticeEn": "Important: The 120th U.S. Congress takes office on January 3, 2027, and newly elected governors take office in January 2027. Always verify current officeholders on USCIS Test Updates right before your interview, and override any name in Settings if needed.",
+  "transitionNoticeZh": "重要提醒：美國第 120 屆國會將於 2027 年 1 月 3 日宣誓就職，部分新任州長亦於 2027 年 1 月就任。面試前請務必前往 USCIS 官方更新頁面確認最新官員姓名；若有人事異動，隨時可在「設定」中自行覆寫。",
+  "officialLinks": {
+    "testUpdates": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/check-for-test-updates",
+    "senate": "https://www.senate.gov/senators/",
+    "house": "https://www.house.gov/representatives/find-your-representative",
+    "governors": "https://www.usa.gov/state-governor"
+  },
+  "federal": {
+    "president": {
+      "primary": "Donald J. Trump",
+      "accepted": ["Donald J. Trump", "Donald Trump", "Trump"],
+      "zh": "唐納·川普（Donald J. Trump）"
+    },
+    "vicePresident": {
+      "primary": "JD Vance",
+      "accepted": ["JD Vance", "J.D. Vance", "Vance"],
+      "zh": "J.D. 范斯（JD Vance）"
+    },
+    "houseSpeaker": {
+      "primary": "Mike Johnson",
+      "accepted": ["Mike Johnson", "Johnson", "James Michael Johnson"],
+      "zh": "麥克·強生（Mike Johnson）"
+    },
+    "chiefJustice": {
+      "primary": "John Roberts",
+      "accepted": ["John Roberts", "John G. Roberts, Jr.", "John G. Roberts", "Roberts"],
+      "zh": "約翰·羅伯茲（John Roberts）"
+    }
+  },
+  "jurisdictions": [
+    { "code": "AL", "nameEn": "Alabama", "nameZh": "阿拉巴馬州", "type": "state", "capitalEn": "Montgomery", "capitalZh": "蒙哥馬利（Montgomery）", "governor": "Kay Ivey", "senators": ["Tommy Tuberville", "Katie Britt"] },
+    { "code": "AK", "nameEn": "Alaska", "nameZh": "阿拉斯加州", "type": "state", "capitalEn": "Juneau", "capitalZh": "朱諾（Juneau）", "governor": "Jonathan Kreiss-Tomkins", "senators": ["Lisa Murkowski", "Dan Sullivan"] },
+    { "code": "AS", "nameEn": "American Samoa", "nameZh": "美屬薩摩亞", "type": "territory", "capitalEn": "Pago Pago", "capitalZh": "帕果帕果（Pago Pago）", "governor": "Pula Nikolao Pula", "senators": [] },
+    { "code": "AZ", "nameEn": "Arizona", "nameZh": "亞利桑那州", "type": "state", "capitalEn": "Phoenix", "capitalZh": "鳳凰城（Phoenix）", "governor": "Katie Hobbs", "senators": ["Mark Kelly", "Ruben Gallego"] },
+    { "code": "AR", "nameEn": "Arkansas", "nameZh": "阿肯色州", "type": "state", "capitalEn": "Little Rock", "capitalZh": "小岩城（Little Rock）", "governor": "Sarah Huckabee Sanders", "senators": ["John Boozman", "Tom Cotton"] },
+    { "code": "CA", "nameEn": "California", "nameZh": "加利福尼亞州", "type": "state", "capitalEn": "Sacramento", "capitalZh": "沙加緬度（Sacramento）", "governor": "Gavin Newsom", "senators": ["Alex Padilla", "Adam Schiff"] },
+    { "code": "CO", "nameEn": "Colorado", "nameZh": "科羅拉多州", "type": "state", "capitalEn": "Denver", "capitalZh": "丹佛（Denver）", "governor": "Jared Polis", "senators": ["Michael Bennet", "John Hickenlooper"] },
+    { "code": "CT", "nameEn": "Connecticut", "nameZh": "康乃狄克州", "type": "state", "capitalEn": "Hartford", "capitalZh": "哈特福（Hartford）", "governor": "Ned Lamont", "senators": ["Richard Blumenthal", "Chris Murphy"] },
+    { "code": "DE", "nameEn": "Delaware", "nameZh": "德拉瓦州", "type": "state", "capitalEn": "Dover", "capitalZh": "多佛（Dover）", "governor": "Matt Meyer", "senators": ["Chris Coons", "Lisa Blunt Rochester"] },
+    { "code": "DC", "nameEn": "District of Columbia", "nameZh": "華盛頓哥倫比亞特區", "type": "district", "capitalEn": null, "capitalZh": null, "governor": null, "governorNoteEn": "D.C. does not have a governor. (Current Mayor: Muriel Bowser)", "governorNoteZh": "哥倫比亞特區沒有州長（D.C. does not have a governor）。（現任市長：Muriel Bowser）", "senators": [] },
+    { "code": "FL", "nameEn": "Florida", "nameZh": "佛羅里達州", "type": "state", "capitalEn": "Tallahassee", "capitalZh": "塔拉赫西（Tallahassee）", "governor": "Ron DeSantis", "senators": ["Rick Scott", "Ashley Moody"] },
+    { "code": "GA", "nameEn": "Georgia", "nameZh": "喬治亞州", "type": "state", "capitalEn": "Atlanta", "capitalZh": "亞特蘭大（Atlanta）", "governor": "Brian Kemp", "senators": ["Jon Ossoff", "Raphael Warnock"] },
+    { "code": "GU", "nameEn": "Guam", "nameZh": "關島", "type": "territory", "capitalEn": "Hagåtña", "capitalZh": "阿加尼亞（Hagåtña）", "governor": "Lou Leon Guerrero", "senators": [] },
+    { "code": "HI", "nameEn": "Hawaii", "nameZh": "夏威夷州", "type": "state", "capitalEn": "Honolulu", "capitalZh": "檀香山（Honolulu）", "governor": "Josh Green", "senators": ["Brian Schatz", "Mazie Hirono"] },
+    { "code": "ID", "nameEn": "Idaho", "nameZh": "愛達荷州", "type": "state", "capitalEn": "Boise", "capitalZh": "波夕（Boise）", "governor": "Brad Little", "senators": ["Mike Crapo", "Jim Risch"] },
+    { "code": "IL", "nameEn": "Illinois", "nameZh": "伊利諾州", "type": "state", "capitalEn": "Springfield", "capitalZh": "春田（Springfield）", "governor": "JB Pritzker", "senators": ["Dick Durbin", "Tammy Duckworth"] },
+    { "code": "IN", "nameEn": "Indiana", "nameZh": "印第安納州", "type": "state", "capitalEn": "Indianapolis", "capitalZh": "印第安納波利斯（Indianapolis）", "governor": "Mike Braun", "senators": ["Todd Young", "Jim Banks"] },
+    { "code": "IA", "nameEn": "Iowa", "nameZh": "愛荷華州", "type": "state", "capitalEn": "Des Moines", "capitalZh": "德梅因（Des Moines）", "governor": "Kim Reynolds", "senators": ["Chuck Grassley", "Joni Ernst"] },
+    { "code": "KS", "nameEn": "Kansas", "nameZh": "堪薩斯州", "type": "state", "capitalEn": "Topeka", "capitalZh": "托皮卡（Topeka）", "governor": "Laura Kelly", "senators": ["Jerry Moran", "Roger Marshall"] },
+    { "code": "KY", "nameEn": "Kentucky", "nameZh": "肯塔基州", "type": "state", "capitalEn": "Frankfort", "capitalZh": "法蘭克福（Frankfort）", "governor": "Andy Beshear", "senators": ["Mitch McConnell", "Rand Paul"] },
+    { "code": "LA", "nameEn": "Louisiana", "nameZh": "路易斯安那州", "type": "state", "capitalEn": "Baton Rouge", "capitalZh": "巴頓魯治（Baton Rouge）", "governor": "Jeff Landry", "senators": ["Bill Cassidy", "John Kennedy"] },
+    { "code": "ME", "nameEn": "Maine", "nameZh": "緬因州", "type": "state", "capitalEn": "Augusta", "capitalZh": "奧古斯塔（Augusta）", "governor": "Janet Mills", "senators": ["Susan Collins", "Angus King"] },
+    { "code": "MD", "nameEn": "Maryland", "nameZh": "馬里蘭州", "type": "state", "capitalEn": "Annapolis", "capitalZh": "安那波利斯（Annapolis）", "governor": "Wes Moore", "senators": ["Chris Van Hollen", "Angela Alsobrooks"] },
+    { "code": "MA", "nameEn": "Massachusetts", "nameZh": "麻薩諸塞州", "type": "state", "capitalEn": "Boston", "capitalZh": "波士頓（Boston）", "governor": "Maura Healey", "senators": ["Elizabeth Warren", "Ed Markey"] },
+    { "code": "MI", "nameEn": "Michigan", "nameZh": "密西根州", "type": "state", "capitalEn": "Lansing", "capitalZh": "蘭辛（Lansing）", "governor": "Gretchen Whitmer", "senators": ["Gary Peters", "Elissa Slotkin"] },
+    { "code": "MN", "nameEn": "Minnesota", "nameZh": "明尼蘇達州", "type": "state", "capitalEn": "Saint Paul", "capitalZh": "聖保羅（Saint Paul）", "governor": "Tim Walz", "senators": ["Amy Klobuchar", "Tina Smith"] },
+    { "code": "MS", "nameEn": "Mississippi", "nameZh": "密西西比州", "type": "state", "capitalEn": "Jackson", "capitalZh": "傑克遜（Jackson）", "governor": "Tate Reeves", "senators": ["Roger Wicker", "Cindy Hyde-Smith"] },
+    { "code": "MO", "nameEn": "Missouri", "nameZh": "密蘇里州", "type": "state", "capitalEn": "Jefferson City", "capitalZh": "傑佛遜城（Jefferson City）", "governor": "Mike Kehoe", "senators": ["Josh Hawley", "Eric Schmitt"] },
+    { "code": "MT", "nameEn": "Montana", "nameZh": "蒙大拿州", "type": "state", "capitalEn": "Helena", "capitalZh": "海倫娜（Helena）", "governor": "Greg Gianforte", "senators": ["Steve Daines", "Tim Sheehy"] },
+    { "code": "NE", "nameEn": "Nebraska", "nameZh": "內布拉斯加州", "type": "state", "capitalEn": "Lincoln", "capitalZh": "林肯（Lincoln）", "governor": "Jim Pillen", "senators": ["Deb Fischer", "Pete Ricketts"] },
+    { "code": "NV", "nameEn": "Nevada", "nameZh": "內華達州", "type": "state", "capitalEn": "Carson City", "capitalZh": "卡森城（Carson City）", "governor": "Joe Lombardo", "senators": ["Catherine Cortez Masto", "Jacky Rosen"] },
+    { "code": "NH", "nameEn": "New Hampshire", "nameZh": "新罕布夏州", "type": "state", "capitalEn": "Concord", "capitalZh": "康科德（Concord）", "governor": "Kelly Ayotte", "senators": ["Jeanne Shaheen", "Maggie Hassan"] },
+    { "code": "NJ", "nameEn": "New Jersey", "nameZh": "紐澤西州", "type": "state", "capitalEn": "Trenton", "capitalZh": "川頓（Trenton）", "governor": "Mikie Sherrill", "senators": ["Cory Booker", "Andy Kim"] },
+    { "code": "NM", "nameEn": "New Mexico", "nameZh": "新墨西哥州", "type": "state", "capitalEn": "Santa Fe", "capitalZh": "聖塔菲（Santa Fe）", "governor": "Michelle Lujan Grisham", "senators": ["Martin Heinrich", "Ben Ray Luján"] },
+    { "code": "NY", "nameEn": "New York", "nameZh": "紐約州", "type": "state", "capitalEn": "Albany", "capitalZh": "奧爾巴尼（Albany）", "governor": "Kathy Hochul", "senators": ["Chuck Schumer", "Kirsten Gillibrand"] },
+    { "code": "NC", "nameEn": "North Carolina", "nameZh": "北卡羅來納州", "type": "state", "capitalEn": "Raleigh", "capitalZh": "羅利（Raleigh）", "governor": "Josh Stein", "senators": ["Thom Tillis", "Ted Budd"] },
+    { "code": "ND", "nameEn": "North Dakota", "nameZh": "北達科他州", "type": "state", "capitalEn": "Bismarck", "capitalZh": "俾斯麥（Bismarck）", "governor": "Kelly Armstrong", "senators": ["John Hoeven", "Kevin Cramer"] },
+    { "code": "MP", "nameEn": "Northern Mariana Islands", "nameZh": "北馬利安納群島", "type": "territory", "capitalEn": "Saipan", "capitalZh": "塞班島（Saipan）", "governor": "David M. Apatang", "senators": [] },
+    { "code": "OH", "nameEn": "Ohio", "nameZh": "俄亥俄州", "type": "state", "capitalEn": "Columbus", "capitalZh": "哥倫布（Columbus）", "governor": "Mike DeWine", "senators": ["Bernie Moreno", "Sherrod Brown"] },
+    { "code": "OK", "nameEn": "Oklahoma", "nameZh": "奧克拉荷馬州", "type": "state", "capitalEn": "Oklahoma City", "capitalZh": "奧克拉荷馬市（Oklahoma City）", "governor": "Kevin Stitt", "senators": ["James Lankford", "Kevin Hern"] },
+    { "code": "OR", "nameEn": "Oregon", "nameZh": "奧勒岡州", "type": "state", "capitalEn": "Salem", "capitalZh": "塞勒姆（Salem）", "governor": "Tina Kotek", "senators": ["Ron Wyden", "Jeff Merkley"] },
+    { "code": "PA", "nameEn": "Pennsylvania", "nameZh": "賓夕法尼亞州", "type": "state", "capitalEn": "Harrisburg", "capitalZh": "哈里斯堡（Harrisburg）", "governor": "Josh Shapiro", "senators": ["John Fetterman", "David McCormick"] },
+    { "code": "PR", "nameEn": "Puerto Rico", "nameZh": "波多黎各", "type": "territory", "capitalEn": "San Juan", "capitalZh": "聖胡安（San Juan）", "governor": "Jenniffer González-Colón", "senators": [] },
+    { "code": "RI", "nameEn": "Rhode Island", "nameZh": "羅德島州", "type": "state", "capitalEn": "Providence", "capitalZh": "普羅維登斯（Providence）", "governor": "Dan McKee", "senators": ["Jack Reed", "Sheldon Whitehouse"] },
+    { "code": "SC", "nameEn": "South Carolina", "nameZh": "南卡羅來納州", "type": "state", "capitalEn": "Columbia", "capitalZh": "哥倫比亞（Columbia）", "governor": "Henry McMaster", "senators": ["Tim Scott", "Darline Graham"] },
+    { "code": "SD", "nameEn": "South Dakota", "nameZh": "南達科他州", "type": "state", "capitalEn": "Pierre", "capitalZh": "皮爾（Pierre）", "governor": "Larry Rhoden", "senators": ["John Thune", "Mike Rounds"] },
+    { "code": "TN", "nameEn": "Tennessee", "nameZh": "田納西州", "type": "state", "capitalEn": "Nashville", "capitalZh": "納什維爾（Nashville）", "governor": "Bill Lee", "senators": ["Marsha Blackburn", "Bill Hagerty"] },
+    { "code": "TX", "nameEn": "Texas", "nameZh": "德克薩斯州", "type": "state", "capitalEn": "Austin", "capitalZh": "奧斯汀（Austin）", "governor": "Greg Abbott", "senators": ["John Cornyn", "Ted Cruz"] },
+    { "code": "VI", "nameEn": "U.S. Virgin Islands", "nameZh": "美屬維京群島", "type": "territory", "capitalEn": "Charlotte Amalie", "capitalZh": "夏洛特阿馬利亞（Charlotte Amalie）", "governor": "Albert Bryan", "senators": [] },
+    { "code": "UT", "nameEn": "Utah", "nameZh": "猶他州", "type": "state", "capitalEn": "Salt Lake City", "capitalZh": "鹽湖城（Salt Lake City）", "governor": "Spencer Cox", "senators": ["Mike Lee", "John Curtis"] },
+    { "code": "VT", "nameEn": "Vermont", "nameZh": "佛蒙特州", "type": "state", "capitalEn": "Montpelier", "capitalZh": "蒙彼利埃（Montpelier）", "governor": "Phil Scott", "senators": ["Bernie Sanders", "Peter Welch"] },
+    { "code": "VA", "nameEn": "Virginia", "nameZh": "維吉尼亞州", "type": "state", "capitalEn": "Richmond", "capitalZh": "里奇蒙（Richmond）", "governor": "Abigail Spanberger", "senators": ["Mark Warner", "Tim Kaine"] },
+    { "code": "WA", "nameEn": "Washington", "nameZh": "華盛頓州", "type": "state", "capitalEn": "Olympia", "capitalZh": "奧林匹亞（Olympia）", "governor": "Bob Ferguson", "senators": ["Patty Murray", "Maria Cantwell"] },
+    { "code": "WV", "nameEn": "West Virginia", "nameZh": "西維吉尼亞州", "type": "state", "capitalEn": "Charleston", "capitalZh": "查爾斯頓（Charleston）", "governor": "Patrick Morrisey", "senators": ["Shelley Moore Capito", "Jim Justice"] },
+    { "code": "WI", "nameEn": "Wisconsin", "nameZh": "威斯康辛州", "type": "state", "capitalEn": "Madison", "capitalZh": "麥迪遜（Madison）", "governor": "Tony Evers", "senators": ["Ron Johnson", "Tammy Baldwin"] },
+    { "code": "WY", "nameEn": "Wyoming", "nameZh": "懷俄明州", "type": "state", "capitalEn": "Cheyenne", "capitalZh": "夏延（Cheyenne）", "governor": "Mark Gordon", "senators": ["John Barrasso", "Cynthia Lummis"] }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "readingVocabulary": [
+    {
+      "id": "people",
+      "titleEn": "People",
+      "titleZh": "人物",
+      "words": [
+        { "word": "Abraham Lincoln", "zh": "亞伯拉罕·林肯" },
+        { "word": "George Washington", "zh": "喬治·華盛頓" }
+      ]
+    },
+    {
+      "id": "civics",
+      "titleEn": "Civics",
+      "titleZh": "公民",
+      "words": [
+        { "word": "American flag", "zh": "美國國旗" },
+        { "word": "Bill of Rights", "zh": "權利法案" },
+        { "word": "capital", "zh": "首都／首府" },
+        { "word": "citizen", "zh": "公民" },
+        { "word": "city", "zh": "城市" },
+        { "word": "Congress", "zh": "國會" },
+        { "word": "country", "zh": "國家" },
+        { "word": "Father of Our Country", "zh": "國父" },
+        { "word": "government", "zh": "政府" },
+        { "word": "President", "zh": "總統" },
+        { "word": "right", "zh": "權利" },
+        { "word": "Senators", "zh": "聯邦參議員" },
+        { "word": "state/states", "zh": "州" },
+        { "word": "White House", "zh": "白宮" }
+      ]
+    },
+    {
+      "id": "places",
+      "titleEn": "Places",
+      "titleZh": "地點",
+      "words": [
+        { "word": "America", "zh": "美洲／美國" },
+        { "word": "United States", "zh": "美國" },
+        { "word": "U.S.", "zh": "美國（縮寫）" }
+      ]
+    },
+    {
+      "id": "holidays",
+      "titleEn": "Holidays",
+      "titleZh": "節日",
+      "words": [
+        { "word": "Presidents' Day", "zh": "總統日" },
+        { "word": "Memorial Day", "zh": "陣亡將士紀念日" },
+        { "word": "Flag Day", "zh": "國旗日" },
+        { "word": "Independence Day", "zh": "獨立紀念日" },
+        { "word": "Labor Day", "zh": "勞動節" },
+        { "word": "Columbus Day", "zh": "哥倫布日" },
+        { "word": "Thanksgiving", "zh": "感恩節" }
+      ]
+    },
+    {
+      "id": "question_words",
+      "titleEn": "Question Words",
+      "titleZh": "疑問詞",
+      "words": [
+        { "word": "How", "zh": "如何／多少" },
+        { "word": "What", "zh": "什麼" },
+        { "word": "When", "zh": "何時" },
+        { "word": "Where", "zh": "哪裡" },
+        { "word": "Who", "zh": "誰" },
+        { "word": "Why", "zh": "為什麼" }
+      ]
+    },
+    {
+      "id": "verbs",
+      "titleEn": "Verbs",
+      "titleZh": "動詞",
+      "words": [
+        { "word": "can", "zh": "能夠" },
+        { "word": "come", "zh": "來" },
+        { "word": "do/does", "zh": "做（助動詞）" },
+        { "word": "elects", "zh": "選舉" },
+        { "word": "have/has", "zh": "有" },
+        { "word": "is/are/was/be", "zh": "是（be 動詞）" },
+        { "word": "lives/lived", "zh": "居住" },
+        { "word": "meet", "zh": "開會／集會" },
+        { "word": "name", "zh": "說出名字" },
+        { "word": "pay", "zh": "支付／繳納" },
+        { "word": "vote", "zh": "投票" },
+        { "word": "want", "zh": "想要" }
+      ]
+    },
+    {
+      "id": "other_function",
+      "titleEn": "Other (Function)",
+      "titleZh": "其他（功能詞）",
+      "words": [
+        { "word": "a", "zh": "一個" },
+        { "word": "for", "zh": "為了／給" },
+        { "word": "here", "zh": "這裡" },
+        { "word": "in", "zh": "在⋯⋯裡面" },
+        { "word": "of", "zh": "⋯⋯的" },
+        { "word": "on", "zh": "在⋯⋯上／日期" },
+        { "word": "the", "zh": "這／那（定冠詞）" },
+        { "word": "to", "zh": "到／向" },
+        { "word": "we", "zh": "我們" }
+      ]
+    },
+    {
+      "id": "other_content",
+      "titleEn": "Other (Content)",
+      "titleZh": "其他（實詞）",
+      "words": [
+        { "word": "colors", "zh": "顏色" },
+        { "word": "dollar bill", "zh": "美元鈔票" },
+        { "word": "first", "zh": "第一" },
+        { "word": "largest", "zh": "最大的" },
+        { "word": "many", "zh": "許多" },
+        { "word": "most", "zh": "最多" },
+        { "word": "north", "zh": "北方" },
+        { "word": "one", "zh": "一" },
+        { "word": "people", "zh": "人民／人們" },
+        { "word": "second", "zh": "第二" },
+        { "word": "south", "zh": "南方" }
+      ]
+    }
+  ],
+  "writingVocabulary": [
+    {
+      "id": "people",
+      "titleEn": "People",
+      "titleZh": "人物",
+      "words": [
+        { "word": "Adams", "zh": "亞當斯" },
+        { "word": "Lincoln", "zh": "林肯" },
+        { "word": "Washington", "zh": "華盛頓" }
+      ]
+    },
+    {
+      "id": "civics",
+      "titleEn": "Civics",
+      "titleZh": "公民",
+      "words": [
+        { "word": "American Indians", "zh": "美洲原住民" },
+        { "word": "capital", "zh": "首都／首府" },
+        { "word": "citizens", "zh": "公民" },
+        { "word": "Civil War", "zh": "美國內戰" },
+        { "word": "Congress", "zh": "國會" },
+        { "word": "Father of Our Country", "zh": "國父" },
+        { "word": "flag", "zh": "國旗" },
+        { "word": "free", "zh": "自由的" },
+        { "word": "freedom of speech", "zh": "言論自由" },
+        { "word": "President", "zh": "總統" },
+        { "word": "right", "zh": "權利" },
+        { "word": "Senators", "zh": "聯邦參議員" },
+        { "word": "state/states", "zh": "州" },
+        { "word": "White House", "zh": "白宮" }
+      ]
+    },
+    {
+      "id": "places",
+      "titleEn": "Places",
+      "titleZh": "地點",
+      "words": [
+        { "word": "Alaska", "zh": "阿拉斯加" },
+        { "word": "California", "zh": "加州" },
+        { "word": "Canada", "zh": "加拿大" },
+        { "word": "Delaware", "zh": "德拉瓦州" },
+        { "word": "Mexico", "zh": "墨西哥" },
+        { "word": "New York City", "zh": "紐約市" },
+        { "word": "United States", "zh": "美國" },
+        { "word": "Washington", "zh": "華盛頓" },
+        { "word": "Washington, D.C.", "zh": "華盛頓特區" }
+      ]
+    },
+    {
+      "id": "months",
+      "titleEn": "Months",
+      "titleZh": "月份",
+      "words": [
+        { "word": "February", "zh": "二月" },
+        { "word": "May", "zh": "五月" },
+        { "word": "June", "zh": "六月" },
+        { "word": "July", "zh": "七月" },
+        { "word": "September", "zh": "九月" },
+        { "word": "October", "zh": "十月" },
+        { "word": "November", "zh": "十一月" }
+      ]
+    },
+    {
+      "id": "holidays",
+      "titleEn": "Holidays",
+      "titleZh": "節日",
+      "words": [
+        { "word": "Presidents' Day", "zh": "總統日" },
+        { "word": "Memorial Day", "zh": "陣亡將士紀念日" },
+        { "word": "Flag Day", "zh": "國旗日" },
+        { "word": "Independence Day", "zh": "獨立紀念日" },
+        { "word": "Labor Day", "zh": "勞動節" },
+        { "word": "Columbus Day", "zh": "哥倫布日" },
+        { "word": "Thanksgiving", "zh": "感恩節" }
+      ]
+    },
+    {
+      "id": "verbs",
+      "titleEn": "Verbs",
+      "titleZh": "動詞",
+      "words": [
+        { "word": "can", "zh": "能夠" },
+        { "word": "come", "zh": "來" },
+        { "word": "elect", "zh": "選舉" },
+        { "word": "have/has", "zh": "有" },
+        { "word": "is/was/be", "zh": "是（be 動詞）" },
+        { "word": "lives/lived", "zh": "居住" },
+        { "word": "meets", "zh": "開會" },
+        { "word": "pay", "zh": "繳納" },
+        { "word": "vote", "zh": "投票" },
+        { "word": "want", "zh": "想要" }
+      ]
+    },
+    {
+      "id": "other_function",
+      "titleEn": "Other (Function)",
+      "titleZh": "其他（功能詞）",
+      "words": [
+        { "word": "and", "zh": "和" },
+        { "word": "during", "zh": "在⋯⋯期間" },
+        { "word": "for", "zh": "為了" },
+        { "word": "here", "zh": "這裡" },
+        { "word": "in", "zh": "在⋯⋯裡面" },
+        { "word": "of", "zh": "⋯⋯的" },
+        { "word": "on", "zh": "在⋯⋯上／日期" },
+        { "word": "the", "zh": "這／那" },
+        { "word": "to", "zh": "到／向" },
+        { "word": "we", "zh": "我們" }
+      ]
+    },
+    {
+      "id": "other_content",
+      "titleEn": "Other (Content)",
+      "titleZh": "其他（實詞）",
+      "words": [
+        { "word": "blue", "zh": "藍色" },
+        { "word": "dollar bill", "zh": "美元鈔票" },
+        { "word": "fifty/50", "zh": "五十／50" },
+        { "word": "first", "zh": "第一" },
+        { "word": "largest", "zh": "最大的" },
+        { "word": "most", "zh": "最多" },
+        { "word": "north", "zh": "北方" },
+        { "word": "one", "zh": "一" },
+        { "word": "one hundred/100", "zh": "一百／100" },
+        { "word": "people", "zh": "人民" },
+        { "word": "red", "zh": "紅色" },
+        { "word": "second", "zh": "第二" },
+        { "word": "south", "zh": "南方" },
+        { "word": "taxes", "zh": "稅金" },
+        { "word": "white", "zh": "白色" }
+      ]
+    }
+  ],
+  "readingSentences": [
+    { "id": 1, "en": "Who was George Washington?", "zh": "喬治·華盛頓是誰？", "category": "People" },
+    { "id": 2, "en": "Who was Abraham Lincoln?", "zh": "亞伯拉罕·林肯是誰？", "category": "People" },
+    { "id": 3, "en": "Who is the Father of Our Country?", "zh": "誰是我們的國父？", "category": "People" },
+    { "id": 4, "en": "Who was the first President?", "zh": "誰是第一任總統？", "category": "People" },
+    { "id": 5, "en": "Who is on the dollar bill?", "zh": "誰印在美元鈔票上？", "category": "People" },
+    { "id": 6, "en": "What is the capital of the United States?", "zh": "美國的首都是什麼？", "category": "Civics" },
+    { "id": 7, "en": "Where is the White House?", "zh": "白宮在哪裡？", "category": "Civics" },
+    { "id": 8, "en": "Who lives in the White House?", "zh": "誰住在白宮裡？", "category": "Civics" },
+    { "id": 9, "en": "Where does Congress meet?", "zh": "國會在哪裡開會？", "category": "Civics" },
+    { "id": 10, "en": "How many Senators do we have?", "zh": "我們有多少位聯邦參議員？", "category": "Civics" },
+    { "id": 11, "en": "Who elects Congress?", "zh": "誰選舉國會議員？", "category": "Civics" },
+    { "id": 12, "en": "Who can vote?", "zh": "誰可以投票？", "category": "Civics" },
+    { "id": 13, "en": "What is one right of a citizen?", "zh": "公民的一項權利是什麼？", "category": "Civics" },
+    { "id": 14, "en": "What is the Bill of Rights?", "zh": "什麼是權利法案？", "category": "Civics" },
+    { "id": 15, "en": "How many states are in the United States?", "zh": "美國有多少個州？", "category": "Places" },
+    { "id": 16, "en": "What is the largest state?", "zh": "最大的州是哪一個？", "category": "Places" },
+    { "id": 17, "en": "What state has the most people?", "zh": "哪個州的人口最多？", "category": "Places" },
+    { "id": 18, "en": "What country is north of the United States?", "zh": "美國北邊是哪個國家？", "category": "Places" },
+    { "id": 19, "en": "What country is south of the United States?", "zh": "美國南邊是哪個國家？", "category": "Places" },
+    { "id": 20, "en": "What was the first city capital of the United States?", "zh": "美國的第一個首都市是哪裡？", "category": "Places" },
+    { "id": 21, "en": "What are the colors of the American flag?", "zh": "美國國旗有哪些顏色？", "category": "Civics" },
+    { "id": 22, "en": "When is Presidents' Day?", "zh": "總統日是什麼時候？", "category": "Holidays" },
+    { "id": 23, "en": "When is Memorial Day?", "zh": "陣亡將士紀念日是什麼時候？", "category": "Holidays" },
+    { "id": 24, "en": "When is Flag Day?", "zh": "國旗日是什麼時候？", "category": "Holidays" },
+    { "id": 25, "en": "When is Independence Day?", "zh": "獨立紀念日是什麼時候？", "category": "Holidays" },
+    { "id": 26, "en": "When is Labor Day?", "zh": "勞動節是什麼時候？", "category": "Holidays" },
+    { "id": 27, "en": "When is Columbus Day?", "zh": "哥倫布日是什麼時候？", "category": "Holidays" },
+    { "id": 28, "en": "When is Thanksgiving?", "zh": "感恩節是什麼時候？", "category": "Holidays" },
+    { "id": 29, "en": "Why do people come to America?", "zh": "人們為什麼來到美國？", "category": "Civics" },
+    { "id": 30, "en": "Why do people want to be citizens?", "zh": "人們為什麼想成為公民？", "category": "Civics" },
+    { "id": 31, "en": "What do people pay to the government?", "zh": "人們要向政府繳納什麼？", "category": "Civics" },
+    { "id": 32, "en": "When do we vote for President?", "zh": "我們什麼時候選總統？", "category": "Civics" },
+    { "id": 33, "en": "Who lived here first?", "zh": "誰最先住在這裡？", "category": "People" },
+    { "id": 34, "en": "Name one state in the north.", "zh": "說出一個北方的州。", "category": "Places" },
+    { "id": 35, "en": "Name one state in the south.", "zh": "說出一個南方的州。", "category": "Places" },
+    { "id": 36, "en": "Who was the second President of the U.S.?", "zh": "誰是美國第二任總統？", "category": "People" }
+  ],
+  "writingSentences": [
+    { "id": 1, "en": "Washington was the first President.", "zh": "華盛頓是第一任總統。", "category": "People" },
+    { "id": 2, "en": "Washington is the Father of Our Country.", "zh": "華盛頓是我們的國父。", "category": "People" },
+    { "id": 3, "en": "Washington is on the dollar bill.", "zh": "華盛頓印在美元鈔票上。", "category": "People" },
+    { "id": 4, "en": "Adams was the second President.", "zh": "亞當斯是第二任總統。", "category": "People" },
+    { "id": 5, "en": "Lincoln was President during the Civil War.", "zh": "林肯在內戰期間擔任總統。", "category": "People" },
+    { "id": 6, "en": "The capital of the United States is Washington, D.C.", "zh": "美國的首都是華盛頓特區。", "category": "Civics", "acceptedVariants": ["The capital of the United States is Washington DC."] },
+    { "id": 7, "en": "The President lives in the White House.", "zh": "總統住在白宮。", "category": "Civics" },
+    { "id": 8, "en": "Congress meets in Washington, D.C.", "zh": "國會在華盛頓特區開會。", "category": "Civics", "acceptedVariants": ["Congress meets in Washington DC."] },
+    { "id": 9, "en": "We have one hundred Senators.", "zh": "我們有一百位聯邦參議員。", "category": "Civics", "acceptedVariants": ["We have 100 Senators."] },
+    { "id": 10, "en": "The United States has 50 states.", "zh": "美國有 50 個州。", "category": "Places", "acceptedVariants": ["The United States has fifty states."] },
+    { "id": 11, "en": "The flag is red, white, and blue.", "zh": "國旗是紅、白、藍三色。", "category": "Civics" },
+    { "id": 12, "en": "Citizens can vote.", "zh": "公民可以投票。", "category": "Civics" },
+    { "id": 13, "en": "Citizens have the right to vote.", "zh": "公民有投票權。", "category": "Civics" },
+    { "id": 14, "en": "We vote for President in November.", "zh": "我們在十一月選舉總統。", "category": "Months" },
+    { "id": 15, "en": "The people elect Congress.", "zh": "人民選舉國會議員。", "category": "Civics" },
+    { "id": 16, "en": "Freedom of speech is one right.", "zh": "言論自由是一項權利。", "category": "Civics" },
+    { "id": 17, "en": "We have to pay taxes.", "zh": "我們必須繳稅。", "category": "Civics" },
+    { "id": 18, "en": "People come to the United States to be free.", "zh": "人們來到美國追求自由。", "category": "Civics" },
+    { "id": 19, "en": "People want to vote in the United States.", "zh": "人們想在美國投票。", "category": "Civics" },
+    { "id": 20, "en": "American Indians lived here first.", "zh": "美洲原住民最先住在這裡。", "category": "People" },
+    { "id": 21, "en": "Alaska is the largest state.", "zh": "阿拉斯加是最大的州。", "category": "Places" },
+    { "id": 22, "en": "California has the most people.", "zh": "加州人口最多。", "category": "Places" },
+    { "id": 23, "en": "Canada is north of the United States.", "zh": "加拿大在美國的北邊。", "category": "Places" },
+    { "id": 24, "en": "Mexico is south of the United States.", "zh": "墨西哥在美國的南邊。", "category": "Places" },
+    { "id": 25, "en": "Delaware was the first state.", "zh": "德拉瓦州是第一個州。", "category": "Places" },
+    { "id": 26, "en": "New York City was the first capital.", "zh": "紐約市曾是第一個首都。", "category": "Places" },
+    { "id": 27, "en": "Presidents' Day is in February.", "zh": "總統日在二月。", "category": "Holidays", "acceptedVariants": ["Presidents Day is in February."] },
+    { "id": 28, "en": "Memorial Day is in May.", "zh": "陣亡將士紀念日在五月。", "category": "Holidays" },
+    { "id": 29, "en": "Flag Day is in June.", "zh": "國旗日在六月。", "category": "Holidays" },
+    { "id": 30, "en": "Independence Day is in July.", "zh": "獨立紀念日在七月。", "category": "Holidays" },
+    { "id": 31, "en": "Labor Day is in September.", "zh": "勞動節在九月。", "category": "Holidays" },
+    { "id": 32, "en": "Columbus Day is in October.", "zh": "哥倫布日在十月。", "category": "Holidays" },
+    { "id": 33, "en": "Thanksgiving is in November.", "zh": "感恩節在十一月。", "category": "Holidays" },
+    { "id": 34, "en": "Washington is the capital of the United States.", "zh": "華盛頓是美國的首都。", "category": "Places" },
+    { "id": 35, "en": "Citizens elect Senators.", "zh": "公民選舉參議員。", "category": "Civics" },
+    { "id": 36, "en": "Most people lived in the north during the Civil War.", "zh": "內戰期間多數人住在北方。", "category": "Civics" }
+  ]
+}

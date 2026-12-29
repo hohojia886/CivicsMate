@@ -1,0 +1,3050 @@
+[
+  {
+    "id": 1,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "What is the form of government of the United States?",
+    "questionZh": "美國的政府體制是什麼？",
+    "answersEn": [
+      "Republic",
+      "Constitution-based federal republic",
+      "Representative democracy"
+    ],
+    "answersZh": [
+      "共和國",
+      "以憲法為基礎的聯邦共和國",
+      "代議民主制"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Constitutional monarchy", "Parliamentary dictatorship", "Direct socialism"],
+    "distractorsZh": ["君主立憲制", "議會獨裁制", "直接社會主義"]
+  },
+  {
+    "id": 2,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "What is the supreme law of the land?",
+    "questionZh": "美國的最高法律是什麼？",
+    "answersEn": [
+      "(U.S.) Constitution"
+    ],
+    "answersZh": [
+      "（美國）憲法"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": ["Declaration of Independence", "Articles of Confederation", "Federalist Papers"],
+    "distractorsZh": ["獨立宣言", "邦聯條例", "聯邦黨人文集"]
+  },
+  {
+    "id": 3,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "Name one thing the U.S. Constitution does.",
+    "questionZh": "說出美國憲法的一項功能。",
+    "answersEn": [
+      "Forms the government",
+      "Defines powers of government",
+      "Defines the parts of government",
+      "Protects the rights of the people"
+    ],
+    "answersZh": [
+      "組成政府",
+      "界定政府權力",
+      "界定政府架構／部門",
+      "保護人民的權利"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Declares war on foreign countries",
+      "Appoints state governors directly",
+      "Sets annual federal tax rates"
+    ],
+    "distractorsZh": [
+      "對外國宣戰",
+      "直接任命各州州長",
+      "制定每年聯邦稅率"
+    ]
+  },
+  {
+    "id": 4,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "The U.S. Constitution starts with the words “We the People.” What does “We the People” mean?",
+    "questionZh": "美國憲法以「我們人民（We the People）」開頭，這代表什麼意思？",
+    "answersEn": [
+      "Self-government",
+      "Popular sovereignty",
+      "Consent of the governed",
+      "People should govern themselves",
+      "(Example of) social contract"
+    ],
+    "answersZh": [
+      "自治",
+      "主權在民",
+      "被統治者的同意",
+      "人民應該自我治理",
+      "社會契約（的體現）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Absolute monarchy", "Rule by Congress alone", "Hereditary leadership"],
+    "distractorsZh": ["絕對君主制", "僅由國會統治", "世襲領導制度"]
+  },
+  {
+    "id": 5,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "How are changes made to the U.S. Constitution?",
+    "questionZh": "如何修改美國憲法？",
+    "answersEn": [
+      "Amendments",
+      "The amendment process"
+    ],
+    "answersZh": [
+      "修正案",
+      "修憲程序"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Executive orders by the President", "Supreme Court rulings alone", "National referendums only"],
+    "distractorsZh": ["總統發布的行政命令", "僅由最高法院裁定", "僅靠全國公民投票"]
+  },
+  {
+    "id": 6,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "What does the Bill of Rights protect?",
+    "questionZh": "權利法案（Bill of Rights）保護什麼？",
+    "answersEn": [
+      "(The basic) rights of Americans",
+      "(The basic) rights of people living in the United States"
+    ],
+    "answersZh": [
+      "美國人的（基本）權利",
+      "居住在美國的人民的（基本）權利"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Powers of the British king", "Salaries of federal judges", "Borders between U.S. states"],
+    "distractorsZh": ["英國國王的權力", "聯邦法官的薪資", "美國各州之間的邊界"]
+  },
+  {
+    "id": 7,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "How many amendments does the U.S. Constitution have?",
+    "questionZh": "美國憲法總共有幾條修正案？",
+    "answersEn": [
+      "Twenty-seven (27)"
+    ],
+    "answersZh": [
+      "二十七（27）條"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": ["Ten (10)", "Fifty (50)", "Thirteen (13)"],
+    "distractorsZh": ["十（10）條", "五十（50）條", "十三（13）條"]
+  },
+  {
+    "id": 8,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "Why is the Declaration of Independence important?",
+    "questionZh": "為什麼《獨立宣言》很重要？",
+    "answersEn": [
+      "It says America is free from British control.",
+      "It says all people are created equal.",
+      "It identifies inherent rights.",
+      "It identifies individual freedoms."
+    ],
+    "answersZh": [
+      "它宣告美國脫離英國控制而獨立。",
+      "它宣稱人人生而平等。",
+      "它指明了天賦權利。",
+      "它指明了個人自由。"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "It established the Supreme Court.",
+      "It divided Congress into two chambers.",
+      "It created the Electoral College system."
+    ],
+    "distractorsZh": [
+      "它設立了聯邦最高法院。",
+      "它將國會劃分為參眾兩院。",
+      "它建立了選舉人團制度。"
+    ]
+  },
+  {
+    "id": 9,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "What founding document said the American colonies were free from Britain?",
+    "questionZh": "哪一份建國文件宣告美國殖民地脫離英國而自由獨立？",
+    "answersEn": [
+      "Declaration of Independence"
+    ],
+    "answersZh": [
+      "獨立宣言（Declaration of Independence）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Emancipation Proclamation", "Magna Carta", "Gettysburg Address"],
+    "distractorsZh": ["解放奴隸宣言", "大憲章", "蓋茲堡演說"]
+  },
+  {
+    "id": 10,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "Name two important ideas from the Declaration of Independence and the U.S. Constitution.",
+    "questionZh": "說出《獨立宣言》與《美國憲法》中的兩項重要理念。",
+    "answersEn": [
+      "Equality",
+      "Liberty",
+      "Social contract",
+      "Natural rights",
+      "Limited government",
+      "Self-government"
+    ],
+    "answersZh": [
+      "平等",
+      "自由",
+      "社會契約",
+      "天賦人權（自然權利）",
+      "有限政府",
+      "自治"
+    ],
+    "requiredCount": 2,
+    "is6520": false,
+    "distractorsEn": [
+      "Monarchy and feudalism",
+      "State religion and censorship",
+      "Absolute power and hereditary rule"
+    ],
+    "distractorsZh": [
+      "君主制與封建制度",
+      "國教制度與言論審查",
+      "絕對權力與世襲統治"
+    ]
+  },
+  {
+    "id": 11,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "The words “Life, Liberty, and the pursuit of Happiness” are in what founding document?",
+    "questionZh": "「生命、自由和追求幸福的權利」這句話出自哪一份建國文件？",
+    "answersEn": [
+      "Declaration of Independence"
+    ],
+    "answersZh": [
+      "獨立宣言（Declaration of Independence）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["U.S. Constitution", "Bill of Rights", "Federalist Papers"],
+    "distractorsZh": ["美國憲法", "權利法案", "聯邦黨人文集"]
+  },
+  {
+    "id": 12,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "What is the economic system of the United States?",
+    "questionZh": "美國的經濟制度是什麼？",
+    "answersEn": [
+      "Capitalism",
+      "Free market economy"
+    ],
+    "answersZh": [
+      "資本主義",
+      "自由市場經濟"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": ["Command economy", "Mercantilism", "Feudal economy"],
+    "distractorsZh": ["計劃經濟", "重商主義", "封建經濟"]
+  },
+  {
+    "id": 13,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "What is the rule of law?",
+    "questionZh": "什麼是「法治（rule of law）」？",
+    "answersEn": [
+      "Everyone must follow the law.",
+      "Leaders must obey the law.",
+      "Government must obey the law.",
+      "No one is above the law."
+    ],
+    "answersZh": [
+      "每個人都必須遵守法律。",
+      "領導人必須遵守法律。",
+      "政府必須遵守法律。",
+      "沒有人可以凌駕於法律之上。"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Only citizens must follow federal laws.",
+      "The President may ignore laws in peace time.",
+      "Congress writes laws only for the states."
+    ],
+    "distractorsZh": [
+      "只有公民才需要遵守聯邦法律。",
+      "總統在平時可以無視法律。",
+      "國會只為各州制定法律。"
+    ]
+  },
+  {
+    "id": 14,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "Many documents influenced the U.S. Constitution. Name one.",
+    "questionZh": "許多文件影響了《美國憲法》，請說出其中一份。",
+    "answersEn": [
+      "Declaration of Independence",
+      "Articles of Confederation",
+      "Federalist Papers",
+      "Anti-Federalist Papers",
+      "Virginia Declaration of Rights",
+      "Fundamental Orders of Connecticut",
+      "Mayflower Compact",
+      "Iroquois Great Law of Peace"
+    ],
+    "answersZh": [
+      "獨立宣言",
+      "邦聯條例",
+      "聯邦黨人文集",
+      "反聯邦黨人文集",
+      "維吉尼亞權利宣言",
+      "康乃狄克根本法",
+      "五月花公約",
+      "易洛魁和平大法"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Treaty of Versailles", "Emancipation Proclamation", "Monroe Doctrine"],
+    "distractorsZh": ["凡爾賽條約", "解放奴隸宣言", "門羅主義"]
+  },
+  {
+    "id": 15,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "PRINCIPLES_OF_AMERICAN_GOVERNMENT",
+    "questionEn": "There are three branches of government. Why?",
+    "questionZh": "為什麼政府分成三個部門（三權分立）？",
+    "answersEn": [
+      "So one part does not become too powerful",
+      "Checks and balances",
+      "Separation of powers"
+    ],
+    "answersZh": [
+      "避免單一部門權力過大",
+      "制衡機制（Checks and balances）",
+      "權力分立（Separation of powers）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "To let the President veto state laws",
+      "To give states equal seats in the House",
+      "To allow judges to pass federal budgets"
+    ],
+    "distractorsZh": [
+      "讓總統可以否決州法",
+      "讓各州在眾議院擁有相同席次",
+      "讓法官通過聯邦預算"
+    ]
+  },
+  {
+    "id": 16,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Name the three branches of government.",
+    "questionZh": "說出美國政府的三大部門。",
+    "answersEn": [
+      "Legislative, executive, and judicial",
+      "Congress, president, and the courts"
+    ],
+    "answersZh": [
+      "立法、行政與司法",
+      "國會、總統與法院"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Federal, state, and local",
+      "Senate, House, and Cabinet",
+      "Military, treasury, and postal"
+    ],
+    "distractorsZh": [
+      "聯邦、州與地方",
+      "參議院、眾議院與內閣",
+      "軍事、財政與郵政"
+    ]
+  },
+  {
+    "id": 17,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "The President of the United States is in charge of which branch of government?",
+    "questionZh": "美國總統掌管哪一個政府部門？",
+    "answersEn": [
+      "Executive branch"
+    ],
+    "answersZh": [
+      "行政部門（Executive branch）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Legislative branch", "Judicial branch", "Federal Reserve branch"],
+    "distractorsZh": ["立法部門", "司法部門", "聯準會部門"]
+  },
+  {
+    "id": 18,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "What part of the federal government writes laws?",
+    "questionZh": "聯邦政府的哪一個部門負責制定法律？",
+    "answersEn": [
+      "(U.S.) Congress",
+      "(U.S. or national) legislature",
+      "Legislative branch"
+    ],
+    "answersZh": [
+      "（美國）國會",
+      "（美國或國家）立法機關",
+      "立法部門"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["The Supreme Court", "The President's Cabinet", "The Executive branch"],
+    "distractorsZh": ["最高法院", "總統內閣", "行政部門"]
+  },
+  {
+    "id": 19,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "What are the two parts of the U.S. Congress?",
+    "questionZh": "美國國會由哪兩個部分組成？",
+    "answersEn": [
+      "Senate and House (of Representatives)"
+    ],
+    "answersZh": [
+      "參議院與眾議院（Senate and House of Representatives）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Executive and Judicial",
+      "Cabinet and Supreme Court",
+      "Democrats and Republicans"
+    ],
+    "distractorsZh": [
+      "行政部門與司法部門",
+      "內閣與最高法院",
+      "民主黨與共和黨"
+    ]
+  },
+  {
+    "id": 20,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Name one power of the U.S. Congress.",
+    "questionZh": "說出美國國會的一項權力。",
+    "answersEn": [
+      "Writes laws",
+      "Declares war",
+      "Makes the federal budget"
+    ],
+    "answersZh": [
+      "制定法律",
+      "宣戰",
+      "制定聯邦預算"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": ["Vetoes federal bills", "Appoints Supreme Court justices", "Issues driver's licenses"],
+    "distractorsZh": ["否決聯邦法案", "任命最高法院大法官", "核發駕照"]
+  },
+  {
+    "id": 21,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "How many U.S. senators are there?",
+    "questionZh": "美國有多少位聯邦參議員？",
+    "answersEn": [
+      "One hundred (100)"
+    ],
+    "answersZh": [
+      "一百（100）位"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Fifty (50)", "Four hundred thirty-five (435)", "Two hundred (200)"],
+    "distractorsZh": ["五十（50）位", "四百三十五（435）位", "二百（200）位"]
+  },
+  {
+    "id": 22,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "How long is a term for a U.S. senator?",
+    "questionZh": "美國聯邦參議員一任有多長？",
+    "answersEn": [
+      "Six (6) years"
+    ],
+    "answersZh": [
+      "六（6）年"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Two (2) years", "Four (4) years", "Eight (8) years"],
+    "distractorsZh": ["二（2）年", "四（4）年", "八（8）年"]
+  },
+  {
+    "id": 23,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Who is one of your state's U.S. senators now?",
+    "questionZh": "你所在州的現任聯邦參議員之一是誰？",
+    "answersEn": [
+      "Answers will vary."
+    ],
+    "answersZh": [
+      "依居住州別而定。"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "dynamicType": "state_senators",
+    "noteEn": "District of Columbia residents and residents of U.S. territories should answer that D.C. (or the territory where the applicant lives) has no U.S. senators.",
+    "noteZh": "華盛頓特區及美國屬地居民應回答：哥倫比亞特區（或所居住屬地）沒有聯邦參議員。"
+  },
+  {
+    "id": 24,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "How many voting members are in the House of Representatives?",
+    "questionZh": "聯邦眾議院有多少位具有投票權的議員？",
+    "answersEn": [
+      "Four hundred thirty-five (435)"
+    ],
+    "answersZh": [
+      "四百三十五（435）位"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["One hundred (100)", "Five hundred thirty-eight (538)", "Three hundred fifty (350)"],
+    "distractorsZh": ["一百（100）位", "五百三十八（538）位", "三百五十（350）位"]
+  },
+  {
+    "id": 25,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "How long is a term for a member of the House of Representatives?",
+    "questionZh": "聯邦眾議員一任有多長？",
+    "answersEn": [
+      "Two (2) years"
+    ],
+    "answersZh": [
+      "二（2）年"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Four (4) years", "Six (6) years", "Lifetime appointment"],
+    "distractorsZh": ["四（4）年", "六（6）年", "終身任職"]
+  },
+  {
+    "id": 26,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Why do U.S. representatives serve shorter terms than U.S. senators?",
+    "questionZh": "為什麼聯邦眾議員的任期比參議員短？",
+    "answersEn": [
+      "To more closely follow public opinion"
+    ],
+    "answersZh": [
+      "更能密切反映民意"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "To limit the power of the Supreme Court",
+      "Because states have equal seats in the House",
+      "Because only citizens over 35 can vote for them"
+    ],
+    "distractorsZh": [
+      "為了限制最高法院的權力",
+      "因為各州在眾議院擁有相同席次",
+      "因為只有 35 歲以上公民才能投票選舉"
+    ]
+  },
+  {
+    "id": 27,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "How many senators does each state have?",
+    "questionZh": "每個州有多少位聯邦參議員？",
+    "answersEn": [
+      "Two (2)"
+    ],
+    "answersZh": [
+      "二（2）位"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["One (1)", "Four (4)", "Depends on state population"],
+    "distractorsZh": ["一（1）位", "四（4）位", "依各州人口決定"]
+  },
+  {
+    "id": 28,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Why does each state have two senators?",
+    "questionZh": "為什麼每個州都有兩位參議員？",
+    "answersEn": [
+      "Equal representation (for small states)",
+      "The Great Compromise (Connecticut Compromise)"
+    ],
+    "answersZh": [
+      "（讓小州享有）平等代表權",
+      "大妥協（康乃狄克妥協案）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Because of the 22nd Amendment",
+      "To match the number of Electoral votes",
+      "Because Congress meets twice a year"
+    ],
+    "distractorsZh": [
+      "因為第 22 條修正案的規定",
+      "為了對應選舉人票數",
+      "因為國會每年開會兩次"
+    ]
+  },
+  {
+    "id": 29,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Name your U.S. representative.",
+    "questionZh": "說出你所在選區的現任聯邦眾議員姓名。",
+    "answersEn": [
+      "Answers will vary."
+    ],
+    "answersZh": [
+      "依居住地址所屬選區而定。"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "dynamicType": "us_representative",
+    "noteEn": "Residents of territories with nonvoting Delegates or Resident Commissioners may provide the name of that Delegate or Commissioner. Also acceptable is any statement that the territory has no (voting) representatives in Congress.",
+    "noteZh": "擁有無投票權代表或駐地專員之美國屬地居民，可說出該代表姓名，或說明該屬地在國會沒有（有投票權的）眾議員。"
+  },
+  {
+    "id": 30,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "What is the name of the Speaker of the House of Representatives now?",
+    "questionZh": "現任聯邦眾議院議長是誰？",
+    "answersEn": [
+      "Visit uscis.gov/citizenship/testupdates for the name of the Speaker of the House of Representatives."
+    ],
+    "answersZh": [
+      "請查詢 uscis.gov/citizenship/testupdates 確認現任眾議院議長。"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "dynamicType": "house_speaker"
+  },
+  {
+    "id": 31,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Who does a U.S. senator represent?",
+    "questionZh": "美國聯邦參議員代表誰？",
+    "answersEn": [
+      "Citizens of their state",
+      "People of their state"
+    ],
+    "answersZh": [
+      "所在州的公民",
+      "所在州的人民"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Only citizens in their district", "The President's Cabinet", "All states equally"],
+    "distractorsZh": ["僅代表選區內的公民", "總統內閣", "平等代表所有州"]
+  },
+  {
+    "id": 32,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Who elects U.S. senators?",
+    "questionZh": "誰選舉聯邦參議員？",
+    "answersEn": [
+      "Citizens from their state"
+    ],
+    "answersZh": [
+      "所在州的公民"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["The state governor", "The Electoral College", "Members of the House"],
+    "distractorsZh": ["州長", "選舉人團", "聯邦眾議員"]
+  },
+  {
+    "id": 33,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Who does a member of the House of Representatives represent?",
+    "questionZh": "聯邦眾議員代表誰？",
+    "answersEn": [
+      "Citizens in their (congressional) district",
+      "Citizens in their district",
+      "People from their (congressional) district",
+      "People in their district"
+    ],
+    "answersZh": [
+      "其（國會）選區內的公民",
+      "其選區內的公民",
+      "來自其（國會）選區的人民",
+      "其選區內的人民"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["The entire United States", "Only the state capital", "Federal court justices"],
+    "distractorsZh": ["全體美國人", "僅代表州首府", "聯邦法院法官"]
+  },
+  {
+    "id": 34,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Who elects members of the House of Representatives?",
+    "questionZh": "誰選舉聯邦眾議員？",
+    "answersEn": [
+      "Citizens from their (congressional) district"
+    ],
+    "answersZh": [
+      "其（國會）選區內的公民"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["The U.S. Senate", "The President of the United States", "State legislatures only"],
+    "distractorsZh": ["聯邦參議院", "美國總統", "僅由州議會"]
+  },
+  {
+    "id": 35,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Some states have more representatives than other states. Why?",
+    "questionZh": "為什麼有些州的眾議員席次比其他州多？",
+    "answersEn": [
+      "(Because of) the state's population",
+      "(Because) they have more people",
+      "(Because) some states have more people"
+    ],
+    "answersZh": [
+      "（因為）該州的人口數",
+      "（因為）他們有較多人口",
+      "（因為）有些州人口比較多"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Because of the state's land size", "Because they joined the Union earlier", "Because they pay higher state taxes"],
+    "distractorsZh": ["因為該州的土地面積", "因為他們較早加入聯邦", "因為他們繳交較多州稅"]
+  },
+  {
+    "id": 36,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "The President of the United States is elected for how many years?",
+    "questionZh": "美國總統每任的任期是幾年？",
+    "answersEn": [
+      "Four (4) years"
+    ],
+    "answersZh": [
+      "四（4）年"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": ["Two (2) years", "Six (6) years", "Eight (8) years"],
+    "distractorsZh": ["二（2）年", "六（6）年", "八（8）年"]
+  },
+  {
+    "id": 37,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "The President of the United States can serve only two terms. Why?",
+    "questionZh": "為什麼美國總統只能連任最多兩任？",
+    "answersEn": [
+      "(Because of) the 22nd Amendment",
+      "To keep the president from becoming too powerful"
+    ],
+    "answersZh": [
+      "（因為）憲法第 22 條修正案",
+      "為了防止總統權力過大"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Because of the 19th Amendment", "Because of the Bill of Rights", "By order of the Supreme Court"],
+    "distractorsZh": ["因為第 19 條修正案", "因為權利法案", "依最高法院的命令"]
+  },
+  {
+    "id": 38,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "What is the name of the President of the United States now?",
+    "questionZh": "現任美國總統是誰？",
+    "answersEn": [
+      "Visit uscis.gov/citizenship/testupdates for the name of the President of the United States."
+    ],
+    "answersZh": [
+      "請查詢 uscis.gov/citizenship/testupdates 確認現任美國總統。"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "dynamicType": "president"
+  },
+  {
+    "id": 39,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "What is the name of the Vice President of the United States now?",
+    "questionZh": "現任美國副總統是誰？",
+    "answersEn": [
+      "Visit uscis.gov/citizenship/testupdates for the name of the Vice President of the United States."
+    ],
+    "answersZh": [
+      "請查詢 uscis.gov/citizenship/testupdates 確認現任美國副總統。"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "dynamicType": "vice_president"
+  },
+  {
+    "id": 40,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "If the president can no longer serve, who becomes president?",
+    "questionZh": "如果總統無法繼續任職，誰會繼任成為總統？",
+    "answersEn": [
+      "The Vice President (of the United States)"
+    ],
+    "answersZh": [
+      "（美國）副總統"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["The Speaker of the House", "The Chief Justice", "The Secretary of State"],
+    "distractorsZh": ["眾議院議長", "最高法院首席大法官", "國務卿"]
+  },
+  {
+    "id": 41,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Name one power of the president.",
+    "questionZh": "說出美國總統的一項權力。",
+    "answersEn": [
+      "Signs bills into law",
+      "Vetoes bills",
+      "Enforces laws",
+      "Commander in Chief (of the military)",
+      "Chief diplomat",
+      "Appoints federal judges"
+    ],
+    "answersZh": [
+      "簽署法案使其成為法律",
+      "否決法案",
+      "執行法律",
+      "擔任（三軍）統帥",
+      "首席外交官",
+      "任命聯邦法官"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Declares war without Congress", "Writes Supreme Court decisions", "Sets state income tax rates"],
+    "distractorsZh": ["未經國會同意自行宣戰", "撰寫最高法院判決", "制定各州所得稅率"]
+  },
+  {
+    "id": 42,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Who is Commander in Chief of the U.S. military?",
+    "questionZh": "誰是美國軍隊的三軍統帥？",
+    "answersEn": [
+      "The President (of the United States)"
+    ],
+    "answersZh": [
+      "（美國）總統"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["The Speaker of the House", "The Secretary of State", "The Vice President"],
+    "distractorsZh": ["眾議院議長", "國務卿", "副總統"]
+  },
+  {
+    "id": 43,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Who signs bills to become laws?",
+    "questionZh": "誰簽署法案使其成為法律？",
+    "answersEn": [
+      "The President (of the United States)"
+    ],
+    "answersZh": [
+      "（美國）總統"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["The Chief Justice", "The Speaker of the House", "The Attorney General"],
+    "distractorsZh": ["首席大法官", "眾議院議長", "司法部長"]
+  },
+  {
+    "id": 44,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Who vetoes bills?",
+    "questionZh": "誰有權否決法案？",
+    "answersEn": [
+      "The President (of the United States)"
+    ],
+    "answersZh": [
+      "（美國）總統"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": ["The Supreme Court", "The Senate Majority Leader", "The Vice President"],
+    "distractorsZh": ["最高法院", "參議院多數黨領袖", "副總統"]
+  },
+  {
+    "id": 45,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Who appoints federal judges?",
+    "questionZh": "誰負責任命聯邦法官？",
+    "answersEn": [
+      "The President (of the United States)"
+    ],
+    "answersZh": [
+      "（美國）總統"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["The Chief Justice", "State governors", "Citizens by national election"],
+    "distractorsZh": ["首席大法官", "各州州長", "公民全國投票選出"]
+  },
+  {
+    "id": 46,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "The executive branch has many parts. Name one.",
+    "questionZh": "行政部門包含許多部分，請說出其中一個。",
+    "answersEn": [
+      "President (of the United States)",
+      "Cabinet",
+      "Federal departments and agencies"
+    ],
+    "answersZh": [
+      "（美國）總統",
+      "內閣",
+      "聯邦各部會與機構"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["U.S. Senate", "Supreme Court", "House of Representatives"],
+    "distractorsZh": ["聯邦參議院", "聯邦最高法院", "聯邦眾議院"]
+  },
+  {
+    "id": 47,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "What does the President's Cabinet do?",
+    "questionZh": "總統的內閣有什麼職責？",
+    "answersEn": [
+      "Advises the President (of the United States)"
+    ],
+    "answersZh": [
+      "向（美國）總統提供建議"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Writes federal laws", "Reviews constitutionality of laws", "Elects U.S. senators"],
+    "distractorsZh": ["制定聯邦法律", "審查法律是否違憲", "選舉聯邦參議員"]
+  },
+  {
+    "id": 48,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "What are two Cabinet-level positions?",
+    "questionZh": "說出兩個內閣級職位。",
+    "answersEn": [
+      "Attorney General",
+      "Secretary of Agriculture",
+      "Secretary of Commerce",
+      "Secretary of Education",
+      "Secretary of Energy",
+      "Secretary of Health and Human Services",
+      "Secretary of Homeland Security",
+      "Secretary of Housing and Urban Development",
+      "Secretary of the Interior",
+      "Secretary of Labor",
+      "Secretary of State",
+      "Secretary of Transportation",
+      "Secretary of the Treasury",
+      "Secretary of Veterans Affairs",
+      "Secretary of War (Defense)",
+      "Vice-President",
+      "Administrator of the Environmental Protection Agency",
+      "Administrator of the Small Business Administration",
+      "Director of the Central Intelligence Agency",
+      "Director of the Office of Management and Budget",
+      "Director of National Intelligence",
+      "United States Trade Representative"
+    ],
+    "answersZh": [
+      "司法部長（Attorney General）",
+      "農業部長",
+      "商務部長",
+      "教育部長",
+      "能源部長",
+      "衛生及公共服務部長",
+      "國土安全部長",
+      "住宅及城市發展部長",
+      "內政部長",
+      "勞工部長",
+      "國務卿",
+      "運輸部長",
+      "財政部長",
+      "退伍軍人事務部長",
+      "戰爭部長（國防部長）",
+      "副總統",
+      "環境保護署署長",
+      "小型企業管理局局長",
+      "中央情報局局長",
+      "行政管理和預算局局長",
+      "國家情報總監",
+      "美國貿易代表"
+    ],
+    "requiredCount": 2,
+    "is6520": false,
+    "distractorsEn": [
+      "Speaker of the House and Chief Justice",
+      "Senate Majority Leader and State Governor",
+      "Mayor and Supreme Court Associate Justice"
+    ],
+    "distractorsZh": [
+      "眾議院議長與首席大法官",
+      "參議院多數黨領袖與州長",
+      "市長與最高法院大法官"
+    ]
+  },
+  {
+    "id": 49,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Why is the Electoral College important?",
+    "questionZh": "為什麼選舉人團（Electoral College）制度很重要？",
+    "answersEn": [
+      "It decides who is elected president.",
+      "It provides a compromise between the popular election of the president and congressional selection."
+    ],
+    "answersZh": [
+      "它決定誰當選總統。",
+      "它在全民普選總統與由國會選出總統之間取得折衷。"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "It appoints federal judges for life.",
+      "It approves the annual federal budget.",
+      "It chooses each state's governor."
+    ],
+    "distractorsZh": [
+      "它終身任命聯邦法官。",
+      "它核准年度聯邦預算。",
+      "它選出各州的州長。"
+    ]
+  },
+  {
+    "id": 50,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "What is one part of the judicial branch?",
+    "questionZh": "說出司法部門的一個組成部分。",
+    "answersEn": [
+      "Supreme Court",
+      "Federal Courts"
+    ],
+    "answersZh": [
+      "最高法院（Supreme Court）",
+      "聯邦法院（Federal Courts）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["U.S. Congress", "President's Cabinet", "Electoral College"],
+    "distractorsZh": ["美國國會", "總統內閣", "選舉人團"]
+  },
+  {
+    "id": 51,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "What does the judicial branch do?",
+    "questionZh": "司法部門的職責是什麼？",
+    "answersEn": [
+      "Reviews laws",
+      "Explains laws",
+      "Resolves disputes (disagreements) about the law",
+      "Decides if a law goes against the (U.S.) Constitution"
+    ],
+    "answersZh": [
+      "審查法律",
+      "解釋法律",
+      "解決法律爭議",
+      "判定法律是否違背（美國）憲法"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Signs bills into law",
+      "Prints paper money and coins",
+      "Commands the U.S. military"
+    ],
+    "distractorsZh": [
+      "簽署法案成為法律",
+      "印製紙鈔與鑄造硬幣",
+      "統帥美國軍隊"
+    ]
+  },
+  {
+    "id": 52,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "What is the highest court in the United States?",
+    "questionZh": "美國最高的法院是哪一個？",
+    "answersEn": [
+      "Supreme Court"
+    ],
+    "answersZh": [
+      "最高法院（Supreme Court）"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": ["Court of Appeals", "Federal District Court", "State Superior Court"],
+    "distractorsZh": ["上訴法院", "聯邦地方法院", "州高等法院"]
+  },
+  {
+    "id": 53,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "How many seats are on the Supreme Court?",
+    "questionZh": "美國最高法院有多少個大法官席次？",
+    "answersEn": [
+      "Nine (9)"
+    ],
+    "answersZh": [
+      "九（9）席"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Seven (7)", "Eleven (11)", "Twelve (12)"],
+    "distractorsZh": ["七（7）席", "十一（11）席", "十二（12）席"]
+  },
+  {
+    "id": 54,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "How many Supreme Court justices are usually needed to decide a case?",
+    "questionZh": "最高法院裁決一件案件通常需要幾位大法官的同意？",
+    "answersEn": [
+      "Five (5)"
+    ],
+    "answersZh": [
+      "五（5）位"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Three (3)", "Seven (7)", "Nine (9)"],
+    "distractorsZh": ["三（3）位", "七（7）位", "九（9）位"]
+  },
+  {
+    "id": 55,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "How long do Supreme Court justices serve?",
+    "questionZh": "最高法院大法官的任期有多長？",
+    "answersEn": [
+      "(For) life",
+      "Lifetime appointment",
+      "(Until) retirement"
+    ],
+    "answersZh": [
+      "終身",
+      "終身任命",
+      "（直到）退休"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Six (6) years", "Eight (8) years", "Ten (10) years"],
+    "distractorsZh": ["六（6）年", "八（8）年", "十（10）年"]
+  },
+  {
+    "id": 56,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Supreme Court justices serve for life. Why?",
+    "questionZh": "為什麼最高法院大法官採終身任職？",
+    "answersEn": [
+      "To be independent (of politics)",
+      "To limit outside (political) influence"
+    ],
+    "answersZh": [
+      "為了獨立於政治之外",
+      "為了限制外部（政治）影響"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "To save money on national elections",
+      "So they can write federal tax laws",
+      "Because Congress appoints them every year"
+    ],
+    "distractorsZh": [
+      "為了節省全國選舉經費",
+      "為了讓他們撰寫聯邦稅法",
+      "因為國會每年都會重新任命他們"
+    ]
+  },
+  {
+    "id": 57,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Who is the Chief Justice of the United States now?",
+    "questionZh": "現任美國最高法院首席大法官是誰？",
+    "answersEn": [
+      "Visit uscis.gov/citizenship/testupdates for the name of the Chief Justice of the United States."
+    ],
+    "answersZh": [
+      "請查詢 uscis.gov/citizenship/testupdates 確認現任首席大法官。"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "dynamicType": "chief_justice"
+  },
+  {
+    "id": 58,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Name one power that is only for the federal government.",
+    "questionZh": "說出一項專屬於聯邦政府的權力。",
+    "answersEn": [
+      "Print paper money",
+      "Mint coins",
+      "Declare war",
+      "Create an army",
+      "Make treaties",
+      "Set foreign policy"
+    ],
+    "answersZh": [
+      "印製紙鈔",
+      "鑄造硬幣",
+      "宣戰",
+      "建立軍隊",
+      "締結條約",
+      "制定外交政策"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Give a driver's license", "Provide schooling and education", "Approve zoning and land use"],
+    "distractorsZh": ["核發駕照", "提供學校教育", "核准分區與土地使用"]
+  },
+  {
+    "id": 59,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Name one power that is only for the states.",
+    "questionZh": "說出一項專屬於各州政府的權力。",
+    "answersEn": [
+      "Provide schooling and education",
+      "Provide protection (police)",
+      "Provide safety (fire departments)",
+      "Give a driver's license",
+      "Approve zoning and land use"
+    ],
+    "answersZh": [
+      "提供學校與教育",
+      "提供治安保護（警察）",
+      "提供安全救災（消防）",
+      "核發駕照",
+      "核准都市分區與土地使用"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Print paper money", "Declare war", "Make treaties with foreign nations"],
+    "distractorsZh": ["印製紙鈔", "宣戰", "與外國締結條約"]
+  },
+  {
+    "id": 60,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "What is the purpose of the 10th Amendment?",
+    "questionZh": "憲法第 10 條修正案的目的是什麼？",
+    "answersEn": [
+      "(It states that the) powers not given to the federal government belong to the states or to the people."
+    ],
+    "answersZh": [
+      "（它明定）未賦予聯邦政府的權力，歸屬於各州或人民。"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "It guarantees freedom of speech and religion.",
+      "It limits the President to two terms in office.",
+      "It abolished slavery in the United States."
+    ],
+    "distractorsZh": [
+      "它保障言論自由與宗教自由。",
+      "它限制總統最多擔任兩任。",
+      "它廢除了美國的奴隸制度。"
+    ]
+  },
+  {
+    "id": 61,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "Who is the governor of your state now?",
+    "questionZh": "你所在州的現任州長是誰？",
+    "answersEn": [
+      "Answers will vary."
+    ],
+    "answersZh": [
+      "依居住州別而定。"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "dynamicType": "state_governor",
+    "noteEn": "District of Columbia residents should answer that D.C. does not have a governor.",
+    "noteZh": "華盛頓哥倫比亞特區居民應回答：哥倫比亞特區沒有州長（D.C. does not have a governor）。"
+  },
+  {
+    "id": 62,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "SYSTEM_OF_GOVERNMENT",
+    "questionEn": "What is the capital of your state?",
+    "questionZh": "你所在州的首府是哪裡？",
+    "answersEn": [
+      "Answers will vary."
+    ],
+    "answersZh": [
+      "依居住州別而定。"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "dynamicType": "state_capital",
+    "noteEn": "District of Columbia residents should answer that D.C. is not a state and does not have a capital. Residents of U.S. territories should name the capital of the territory.",
+    "noteZh": "華盛頓特區居民應回答：D.C. 不是一個州，也沒有州首府；美國屬地居民應說出該屬地的首府。"
+  },
+  {
+    "id": 63,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "RIGHTS_AND_RESPONSIBILITIES",
+    "questionEn": "There are four amendments to the U.S. Constitution about who can vote. Describe one of them.",
+    "questionZh": "美國憲法有四條修正案關於誰有投票權，請描述其中一條。",
+    "answersEn": [
+      "Citizens eighteen (18) and older (can vote).",
+      "You don't have to pay (a poll tax) to vote.",
+      "Any citizen can vote. (Women and men can vote.)",
+      "A male citizen of any race (can vote)."
+    ],
+    "answersZh": [
+      "年滿十八（18）歲及以上的公民（可以投票）。",
+      "投票不需要繳費（人頭稅）。",
+      "任何公民都可以投票。（女性和男性都可以投票。）",
+      "任何種族的男性公民（都可以投票）。"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Citizens must own property to vote.",
+      "Only citizens age 21 and older can vote.",
+      "Only natural-born citizens can vote."
+    ],
+    "distractorsZh": [
+      "公民必須擁有房產才能投票。",
+      "只有年滿 21 歲的公民才能投票。",
+      "只有出生即為美國公民的人才能投票。"
+    ]
+  },
+  {
+    "id": 64,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "RIGHTS_AND_RESPONSIBILITIES",
+    "questionEn": "Who can vote in federal elections, run for federal office, and serve on a jury in the United States?",
+    "questionZh": "在美國，誰可以在聯邦選舉中投票、競選聯邦公職及擔任陪審員？",
+    "answersEn": [
+      "Citizens",
+      "Citizens of the United States",
+      "U.S. citizens"
+    ],
+    "answersZh": [
+      "公民",
+      "美國公民",
+      "美國公民（U.S. citizens）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["All lawful permanent residents", "Anyone living in the United States", "Temporary work visa holders"],
+    "distractorsZh": ["所有合法永久居民（綠卡持有人）", "任何居住在美國的人", "持有臨時工作簽證者"]
+  },
+  {
+    "id": 65,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "RIGHTS_AND_RESPONSIBILITIES",
+    "questionEn": "What are three rights of everyone living in the United States?",
+    "questionZh": "說出所有居住在美國的人民享有的三項權利。",
+    "answersEn": [
+      "Freedom of expression",
+      "Freedom of speech",
+      "Freedom of assembly",
+      "Freedom to petition the government",
+      "Freedom of religion",
+      "The right to bear arms"
+    ],
+    "answersZh": [
+      "表達自由",
+      "言論自由",
+      "集會自由",
+      "向政府請願的自由",
+      "宗教自由",
+      "持有及攜帶武器的權利"
+    ],
+    "requiredCount": 3,
+    "is6520": false,
+    "distractorsEn": [
+      "Right to vote in federal elections, run for president, and serve on a jury",
+      "Right to a U.S. passport, free college, and diplomatic immunity",
+      "Right to hold federal office, appoint judges, and ignore state laws"
+    ],
+    "distractorsZh": [
+      "聯邦選舉投票權、競選總統權、擔任陪審員權",
+      "取得美國護照權、免費大學教育權、外交豁免權",
+      "擔任聯邦公職權、任命法官權、無視州法權"
+    ]
+  },
+  {
+    "id": 66,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "RIGHTS_AND_RESPONSIBILITIES",
+    "questionEn": "What do we show loyalty to when we say the Pledge of Allegiance?",
+    "questionZh": "當我們念效忠誓詞（Pledge of Allegiance）時，我們是在向什麼宣誓效忠？",
+    "answersEn": [
+      "The United States",
+      "The flag"
+    ],
+    "answersZh": [
+      "美國（The United States）",
+      "國旗（The flag）"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": ["The President", "The Supreme Court", "Our home state"],
+    "distractorsZh": ["總統", "最高法院", "我們居住的州"]
+  },
+  {
+    "id": 67,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "RIGHTS_AND_RESPONSIBILITIES",
+    "questionEn": "Name two promises that new citizens make in the Oath of Allegiance.",
+    "questionZh": "說出新公民在入籍宣誓（Oath of Allegiance）中做出的兩項承諾。",
+    "answersEn": [
+      "Give up loyalty to other countries",
+      "Defend the (U.S.) Constitution",
+      "Obey the laws of the United States",
+      "Serve in the military (if needed)",
+      "Serve (help, do important work for) the nation (if needed)",
+      "Be loyal to the United States"
+    ],
+    "answersZh": [
+      "放棄對其他國家的效忠",
+      "保衛（美國）憲法",
+      "遵守美國法律",
+      "（如有需要）服兵役",
+      "（如有需要）為國家服務／從事重要工作",
+      "效忠美國"
+    ],
+    "requiredCount": 2,
+    "is6520": false,
+    "distractorsEn": [
+      "Never leave the United States and speak only English",
+      "Run for public office and join a political party",
+      "Own property in a U.S. state and donate to Congress"
+    ],
+    "distractorsZh": [
+      "永不離開美國並只說英語",
+      "競選公職並加入政黨",
+      "在美國擁有房產並向國會捐款"
+    ]
+  },
+  {
+    "id": 68,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "RIGHTS_AND_RESPONSIBILITIES",
+    "questionEn": "How can people become United States citizens?",
+    "questionZh": "人們可以透過什麼方式成為美國公民？",
+    "answersEn": [
+      "Be born in the United States, under the conditions set by the 14th Amendment",
+      "Naturalize",
+      "Derive citizenship (under conditions set by Congress)"
+    ],
+    "answersZh": [
+      "在第 14 條修正案所規定的條件下於美國出生",
+      "歸化入籍（Naturalize）",
+      "（在國會規定的條件下）透過父母取得／衍生公民身分"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Hold a tourist visa for five years",
+      "Buy real estate in any U.S. state",
+      "Receive a recommendation from a governor"
+    ],
+    "distractorsZh": [
+      "持有觀光簽證滿五年",
+      "在美國任何一州購買房地產",
+      "獲得州長的推薦信"
+    ]
+  },
+  {
+    "id": 69,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "RIGHTS_AND_RESPONSIBILITIES",
+    "questionEn": "What are two examples of civic participation in the United States?",
+    "questionZh": "說出在美國公民參與（civic participation）的兩個例子。",
+    "answersEn": [
+      "Vote",
+      "Run for office",
+      "Join a political party",
+      "Help with a campaign",
+      "Join a civic group",
+      "Join a community group",
+      "Give an elected official your opinion (on an issue)",
+      "Contact elected officials",
+      "Support or oppose an issue or policy",
+      "Write to a newspaper"
+    ],
+    "answersZh": [
+      "投票",
+      "競選公職",
+      "加入政黨",
+      "協助競選活動",
+      "加入公民團體",
+      "加入社區團體",
+      "向民選官員表達你（對議題）的意見",
+      "聯繫民選官員",
+      "支持或反對某項議題或政策",
+      "寫信給報紙投書"
+    ],
+    "requiredCount": 2,
+    "is6520": false,
+    "distractorsEn": [
+      "Refuse to pay taxes and ignore jury summons",
+      "Avoid learning about elections and abstain from laws",
+      "Print currency and sign foreign treaties"
+    ],
+    "distractorsZh": [
+      "拒絕繳稅並無視陪審團傳票",
+      "避免了解選舉並無視法律",
+      "自行印鈔並簽署外國條約"
+    ]
+  },
+  {
+    "id": 70,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "RIGHTS_AND_RESPONSIBILITIES",
+    "questionEn": "What is one way Americans can serve their country?",
+    "questionZh": "說出美國人可以為國家服務的一種方式。",
+    "answersEn": [
+      "Vote",
+      "Pay taxes",
+      "Obey the law",
+      "Serve in the military",
+      "Run for office",
+      "Work for local, state, or federal government"
+    ],
+    "answersZh": [
+      "投票",
+      "繳稅",
+      "遵守法律",
+      "服兵役",
+      "競選公職",
+      "在地方、州或聯邦政府任職"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Move to another country permanently", "Refuse to register for Selective Service", "Appoint Supreme Court justices"],
+    "distractorsZh": ["永久移居他國", "拒絕辦理兵役登記", "任命最高法院大法官"]
+  },
+  {
+    "id": 71,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "RIGHTS_AND_RESPONSIBILITIES",
+    "questionEn": "Why is it important to pay federal taxes?",
+    "questionZh": "為什麼繳納聯邦稅很重要？",
+    "answersEn": [
+      "Required by law",
+      "All people pay to fund the federal government",
+      "Required by the (U.S.) Constitution (16th Amendment)",
+      "Civic duty"
+    ],
+    "answersZh": [
+      "法律規定必須繳納",
+      "每個人繳稅以提供聯邦政府運作經費",
+      "（美國）憲法（第 16 條修正案）規定",
+      "公民義務"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Only to pay for private companies",
+      "It is optional for citizens over age 21",
+      "To elect members of the House directly"
+    ],
+    "distractorsZh": [
+      "僅用來資助私人企業",
+      "21 歲以上公民可自由選擇是否繳納",
+      "為了直接選出聯邦眾議員"
+    ]
+  },
+  {
+    "id": 72,
+    "section": "AMERICAN_GOVERNMENT",
+    "subcategory": "RIGHTS_AND_RESPONSIBILITIES",
+    "questionEn": "It is important for all men age 18 through 25 to register for the Selective Service. Name one reason why.",
+    "questionZh": "所有 18 至 25 歲的男性都必須向兵役登記系統（Selective Service）登記，請說出一個原因。",
+    "answersEn": [
+      "Required by law",
+      "Civic duty",
+      "Makes the draft fair, if needed"
+    ],
+    "answersZh": [
+      "法律規定",
+      "公民義務",
+      "若需要徵兵時，確保徵兵制度公平"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Automatically grants a college scholarship",
+      "Replaces the need to pay federal taxes",
+      "Guarantees appointment to Congress"
+    ],
+    "distractorsZh": [
+      "可自動獲得大學獎學金",
+      "可免除繳納聯邦所得稅",
+      "保證能獲任國會議員"
+    ]
+  },
+  {
+    "id": 73,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "The colonists came to America for many reasons. Name one.",
+    "questionZh": "殖民者來到美洲有很多原因，請說出其中一個。",
+    "answersEn": [
+      "Freedom",
+      "Political liberty",
+      "Religious freedom",
+      "Economic opportunity",
+      "Escape persecution"
+    ],
+    "answersZh": [
+      "自由",
+      "政治自由",
+      "宗教自由",
+      "經濟機會",
+      "逃避迫害"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "To vote for the British king",
+      "To fight in World War I",
+      "To establish a federal income tax"
+    ],
+    "distractorsZh": [
+      "為了投票選舉英國國王",
+      "為了參加第一次世界大戰",
+      "為了建立聯邦所得稅"
+    ]
+  },
+  {
+    "id": 74,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "Who lived in America before the Europeans arrived?",
+    "questionZh": "在歐洲人抵達之前，誰居住在美洲？",
+    "answersEn": [
+      "American Indians",
+      "Native Americans"
+    ],
+    "answersZh": [
+      "美洲印第安人（American Indians）",
+      "美洲原住民（Native Americans）"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": ["British colonists", "French explorers", "Spanish governors"],
+    "distractorsZh": ["英國殖民者", "法國探險家", "西班牙總督"]
+  },
+  {
+    "id": 75,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "What group of people was taken and sold as slaves?",
+    "questionZh": "哪一群人被抓來並當作奴隸販賣？",
+    "answersEn": [
+      "Africans",
+      "People from Africa"
+    ],
+    "answersZh": [
+      "非洲人（Africans）",
+      "來自非洲的人民"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Europeans", "Pilgrims", "Federalists"],
+    "distractorsZh": ["歐洲人", "清教徒朝聖者", "聯邦黨人"]
+  },
+  {
+    "id": 76,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "What war did the Americans fight to win independence from Britain?",
+    "questionZh": "美國人為了贏得脫離英國的獨立而打了哪一場戰爭？",
+    "answersEn": [
+      "American Revolution",
+      "The (American) Revolutionary War",
+      "War for (American) Independence"
+    ],
+    "answersZh": [
+      "美國革命",
+      "（美國）獨立戰爭",
+      "獨立戰爭（War for Independence）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["The Civil War", "World War I", "Mexican-American War"],
+    "distractorsZh": ["美國內戰", "第一次世界大戰", "美墨戰爭"]
+  },
+  {
+    "id": 77,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "Name one reason why the Americans declared independence from Britain.",
+    "questionZh": "說出美國人宣佈脫離英國獨立的一個原因。",
+    "answersEn": [
+      "High taxes",
+      "Taxation without representation",
+      "British soldiers stayed in Americans' houses (boarding, quartering)",
+      "They did not have self-government",
+      "Boston Massacre",
+      "Boston Tea Party (Tea Act)",
+      "Stamp Act",
+      "Sugar Act",
+      "Townshend Acts",
+      "Intolerable (Coercive) Acts"
+    ],
+    "answersZh": [
+      "高額稅賦",
+      "無代表不納稅",
+      "英軍強行駐紮在美國人家中（駐軍／寄宿）",
+      "他們沒有自治權",
+      "波士頓屠殺",
+      "波士頓茶黨事件（茶稅法）",
+      "印花稅法",
+      "糖稅法",
+      "湯森法案",
+      "不可容忍法案（強制法案）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Dispute over the Louisiana Purchase",
+      "The bombing of Pearl Harbor",
+      "The stock market crash of 1929"
+    ],
+    "distractorsZh": [
+      "路易斯安那購地的爭議",
+      "珍珠港遭到轟炸",
+      "1929 年股市崩盤"
+    ]
+  },
+  {
+    "id": 78,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "Who wrote the Declaration of Independence?",
+    "questionZh": "誰起草撰寫了《獨立宣言》？",
+    "answersEn": [
+      "(Thomas) Jefferson"
+    ],
+    "answersZh": [
+      "（湯瑪斯·）傑佛遜（Thomas Jefferson）"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": ["George Washington", "Abraham Lincoln", "John Jay"],
+    "distractorsZh": ["喬治·華盛頓", "亞伯拉罕·林肯", "約翰·傑伊"]
+  },
+  {
+    "id": 79,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "When was the Declaration of Independence adopted?",
+    "questionZh": "《獨立宣言》是何時通過的？",
+    "answersEn": [
+      "July 4, 1776"
+    ],
+    "answersZh": [
+      "1776 年 7 月 4 日"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["July 4, 1787", "September 17, 1787", "December 15, 1791"],
+    "distractorsZh": ["1787 年 7 月 4 日", "1787 年 9 月 17 日", "1791 年 12 月 15 日"]
+  },
+  {
+    "id": 80,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "The American Revolution had many important events. Name one.",
+    "questionZh": "美國獨立戰爭有許多重要事件，請說出其中一件。",
+    "answersEn": [
+      "(Battle of) Bunker Hill",
+      "Declaration of Independence",
+      "Washington Crossing the Delaware (Battle of Trenton)",
+      "(Battle of) Saratoga",
+      "Valley Forge (Encampment)",
+      "(Battle of) Yorktown (British surrender at Yorktown)"
+    ],
+    "answersZh": [
+      "邦克山戰役",
+      "發表獨立宣言",
+      "華盛頓橫渡德拉瓦河（特倫頓戰役）",
+      "薩拉托加戰役",
+      "福吉谷（冬營）",
+      "約克鎮戰役（英軍在約克鎮投降）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Battle of Gettysburg", "Battle of Fort Sumter", "Louisiana Purchase"],
+    "distractorsZh": ["蓋茲堡戰役", "桑特堡戰役", "路易斯安那購地"]
+  },
+  {
+    "id": 81,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "There were 13 original states. Name five.",
+    "questionZh": "美國最初有 13 個創始州，請說出其中五個。",
+    "answersEn": [
+      "New Hampshire",
+      "Massachusetts",
+      "Rhode Island",
+      "Connecticut",
+      "New York",
+      "New Jersey",
+      "Pennsylvania",
+      "Delaware",
+      "Maryland",
+      "Virginia",
+      "North Carolina",
+      "South Carolina",
+      "Georgia"
+    ],
+    "answersZh": [
+      "新罕布夏州（New Hampshire）",
+      "麻薩諸塞州（Massachusetts）",
+      "羅德島州（Rhode Island）",
+      "康乃狄克州（Connecticut）",
+      "紐約州（New York）",
+      "紐澤西州（New Jersey）",
+      "賓夕法尼亞州（Pennsylvania）",
+      "德拉瓦州（Delaware）",
+      "馬里蘭州（Maryland）",
+      "維吉尼亞州（Virginia）",
+      "北卡羅來納州（North Carolina）",
+      "南卡羅來納州（South Carolina）",
+      "喬治亞州（Georgia）"
+    ],
+    "requiredCount": 5,
+    "is6520": false,
+    "distractorsEn": [
+      "California, Texas, Florida, Ohio, Illinois",
+      "Alaska, Hawaii, Oregon, Nevada, Arizona",
+      "Washington, Colorado, Utah, Montana, Idaho"
+    ],
+    "distractorsZh": [
+      "加州、德州、佛州、俄亥俄州、伊利諾州",
+      "阿拉斯加、夏威夷、奧勒岡、內華達、亞利桑那",
+      "華盛頓州、科羅拉多、猶他、蒙大拿、愛達荷"
+    ]
+  },
+  {
+    "id": 82,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "What founding document was written in 1787?",
+    "questionZh": "哪一份建國文件是在 1787 年撰寫完成的？",
+    "answersEn": [
+      "(U.S.) Constitution"
+    ],
+    "answersZh": [
+      "（美國）憲法"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Declaration of Independence", "Mayflower Compact", "Emancipation Proclamation"],
+    "distractorsZh": ["獨立宣言", "五月花公約", "解放奴隸宣言"]
+  },
+  {
+    "id": 83,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "The Federalist Papers supported the passage of the U.S. Constitution. Name one of the writers.",
+    "questionZh": "《聯邦黨人文集》支持通過《美國憲法》，請說出其中一位作者。",
+    "answersEn": [
+      "(James) Madison",
+      "(Alexander) Hamilton",
+      "(John) Jay",
+      "Publius"
+    ],
+    "answersZh": [
+      "（詹姆斯·）麥迪遜（James Madison）",
+      "（亞歷山大·）漢密爾頓（Alexander Hamilton）",
+      "（約翰·）傑伊（John Jay）",
+      "普布利烏斯（Publius，共同筆名）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Thomas Jefferson", "Abraham Lincoln", "Franklin Roosevelt"],
+    "distractorsZh": ["湯瑪斯·傑佛遜", "亞伯拉罕·林肯", "富蘭克林·羅斯福"]
+  },
+  {
+    "id": 84,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "Why were the Federalist Papers important?",
+    "questionZh": "為什麼《聯邦黨人文集》很重要？",
+    "answersEn": [
+      "They helped people understand the (U.S.) Constitution.",
+      "They supported passing the (U.S.) Constitution."
+    ],
+    "answersZh": [
+      "它們幫助人民理解《美國憲法》。",
+      "它們支持通過《美國憲法》。"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "They ended the American Civil War.",
+      "They freed enslaved people in the South.",
+      "They declared independence from France."
+    ],
+    "distractorsZh": [
+      "它們結束了美國內戰。",
+      "它們解放了南方各州的奴隸。",
+      "它們宣告脫離法國獨立。"
+    ]
+  },
+  {
+    "id": 85,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "Benjamin Franklin is famous for many things. Name one.",
+    "questionZh": "班傑明·富蘭克林以許多事蹟聞名，請說出其中一件。",
+    "answersEn": [
+      "Founded the first free public libraries",
+      "First Postmaster General of the United States",
+      "Helped write the Declaration of Independence",
+      "Inventor",
+      "U.S. diplomat"
+    ],
+    "answersZh": [
+      "創立第一批免費公共圖書館",
+      "美國第一任郵政總長",
+      "協助撰寫《獨立宣言》",
+      "發明家",
+      "美國外交官"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["First President of the United States", "16th President during the Civil War", "First Chief Justice of the Supreme Court"],
+    "distractorsZh": ["美國第一任總統", "內戰時期第 16 任總統", "最高法院第一任首席大法官"]
+  },
+  {
+    "id": 86,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "George Washington is famous for many things. Name one.",
+    "questionZh": "喬治·華盛頓以許多事蹟聞名，請說出其中一件。",
+    "answersEn": [
+      "“Father of Our Country”",
+      "First president of the United States",
+      "General of the Continental Army",
+      "President of the Constitutional Convention"
+    ],
+    "answersZh": [
+      "「國父（Father of Our Country）」",
+      "美國第一任總統",
+      "大陸軍總司令",
+      "制憲會議主席"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": ["Writer of the Declaration of Independence", "16th president who freed the slaves", "First Secretary of the Treasury"],
+    "distractorsZh": ["《獨立宣言》起草人", "解放奴隸的第 16 任總統", "第一任財政部長"]
+  },
+  {
+    "id": 87,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "Thomas Jefferson is famous for many things. Name one.",
+    "questionZh": "湯瑪斯·傑佛遜以許多事蹟聞名，請說出其中一件。",
+    "answersEn": [
+      "Writer of the Declaration of Independence",
+      "Third president of the United States",
+      "Doubled the size of the United States (Louisiana Purchase)",
+      "First Secretary of State",
+      "Founded the University of Virginia",
+      "Writer of the Virginia Statute on Religious Freedom"
+    ],
+    "answersZh": [
+      "《獨立宣言》起草人",
+      "美國第三任總統",
+      "使美國國土擴張一倍（路易斯安那購地）",
+      "第一任國務卿",
+      "創辦維吉尼亞大學",
+      "撰寫《維吉尼亞宗教自由法》"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["First Secretary of the Treasury", "President during World War II", "Delivered the Gettysburg Address"],
+    "distractorsZh": ["第一任財政部長", "第二次世界大戰期間總統", "發表蓋茲堡演說"]
+  },
+  {
+    "id": 88,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "James Madison is famous for many things. Name one.",
+    "questionZh": "詹姆斯·麥迪遜以許多事蹟聞名，請說出其中一件。",
+    "answersEn": [
+      "“Father of the Constitution”",
+      "Fourth president of the United States",
+      "President during the War of 1812",
+      "One of the writers of the Federalist Papers"
+    ],
+    "answersZh": [
+      "「憲法之父」",
+      "美國第四任總統",
+      "1812 年戰爭期間的總統",
+      "《聯邦黨人文集》作者之一"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["First president of the United States", "General during World War II", "Civil rights leader in the 1960s"],
+    "distractorsZh": ["美國第一任總統", "二戰時期的將軍", "1960 年代民權運動領袖"]
+  },
+  {
+    "id": 89,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "COLONIAL_PERIOD_AND_INDEPENDENCE",
+    "questionEn": "Alexander Hamilton is famous for many things. Name one.",
+    "questionZh": "亞歷山大·漢密爾頓以許多事蹟聞名，請說出其中一件。",
+    "answersEn": [
+      "First Secretary of the Treasury",
+      "One of the writers of the Federalist Papers",
+      "Helped establish the First Bank of the United States",
+      "Aide to General George Washington",
+      "Member of the Continental Congress"
+    ],
+    "answersZh": [
+      "第一任財政部長",
+      "《聯邦黨人文集》作者之一",
+      "協助建立美國第一銀行",
+      "喬治·華盛頓將軍的副官",
+      "大陸會議成員"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Third president of the United States", "Signed the Interstate Highway Act", "Leader of the women's rights movement"],
+    "distractorsZh": ["美國第三任總統", "簽署州際公路法案", "婦女權利運動領袖"]
+  },
+  {
+    "id": 90,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "1800S",
+    "questionEn": "What territory did the United States buy from France in 1803?",
+    "questionZh": "美國在 1803 年從法國購買了哪一塊領土？",
+    "answersEn": [
+      "Louisiana Territory",
+      "Louisiana"
+    ],
+    "answersZh": [
+      "路易斯安那領地（Louisiana Territory）",
+      "路易斯安那（Louisiana）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Alaska Territory", "Texas Republic", "Florida Territory"],
+    "distractorsZh": ["阿拉斯加領地", "德克薩斯共和國", "佛羅里達領地"]
+  },
+  {
+    "id": 91,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "1800S",
+    "questionEn": "Name one war fought by the United States in the 1800s.",
+    "questionZh": "說出美國在 1800 年代（19 世紀）打過的一場戰爭。",
+    "answersEn": [
+      "War of 1812",
+      "Mexican-American War",
+      "Civil War",
+      "Spanish-American War"
+    ],
+    "answersZh": [
+      "1812 年戰爭",
+      "美墨戰爭",
+      "美國內戰（南北戰爭）",
+      "美西戰爭"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["World War I", "Korean War", "Vietnam War"],
+    "distractorsZh": ["第一次世界大戰", "韓戰", "越戰"]
+  },
+  {
+    "id": 92,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "1800S",
+    "questionEn": "Name the U.S. war between the North and the South.",
+    "questionZh": "說出美國北方與南方之間爆發的戰爭名稱。",
+    "answersEn": [
+      "The Civil War"
+    ],
+    "answersZh": [
+      "美國內戰／南北戰爭（The Civil War）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["The Revolutionary War", "War of 1812", "Spanish-American War"],
+    "distractorsZh": ["美國獨立戰爭", "1812 年戰爭", "美西戰爭"]
+  },
+  {
+    "id": 93,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "1800S",
+    "questionEn": "The Civil War had many important events. Name one.",
+    "questionZh": "美國內戰有許多重要事件，請說出其中一件。",
+    "answersEn": [
+      "(Battle of) Fort Sumter",
+      "Emancipation Proclamation",
+      "(Battle of) Vicksburg",
+      "(Battle of) Gettysburg",
+      "Sherman's March",
+      "(Surrender at) Appomattox",
+      "(Battle of) Antietam/Sharpsburg",
+      "Lincoln was assassinated."
+    ],
+    "answersZh": [
+      "桑特堡戰役",
+      "解放奴隸宣言",
+      "維克斯堡戰役",
+      "蓋茲堡戰役",
+      "雪曼向大海進軍",
+      "阿波馬托克斯投降",
+      "安提頓／夏普斯堡戰役",
+      "林肯遇刺"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Boston Tea Party", "Attack on Pearl Harbor", "Battle of Yorktown"],
+    "distractorsZh": ["波士頓茶黨事件", "珍珠港事件", "約克鎮戰役"]
+  },
+  {
+    "id": 94,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "1800S",
+    "questionEn": "Abraham Lincoln is famous for many things. Name one.",
+    "questionZh": "亞伯拉罕·林肯以許多事蹟聞名，請說出其中一件。",
+    "answersEn": [
+      "Freed the slaves (Emancipation Proclamation)",
+      "Saved (or preserved) the Union",
+      "Led the United States during the Civil War",
+      "16th president of the United States",
+      "Delivered the Gettysburg Address"
+    ],
+    "answersZh": [
+      "解放奴隸（發布解放奴隸宣言）",
+      "拯救／維護聯邦統一",
+      "在內戰期間領導美國",
+      "美國第 16 任總統",
+      "發表蓋茲堡演說"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": ["Wrote the Declaration of Independence", "First president of the United States", "President during World War II"],
+    "distractorsZh": ["撰寫《獨立宣言》", "美國第一任總統", "第二次世界大戰期間總統"]
+  },
+  {
+    "id": 95,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "1800S",
+    "questionEn": "What did the Emancipation Proclamation do?",
+    "questionZh": "《解放奴隸宣言》達成了什麼？",
+    "answersEn": [
+      "Freed the slaves",
+      "Freed slaves in the Confederacy",
+      "Freed slaves in the Confederate states",
+      "Freed slaves in most Southern states"
+    ],
+    "answersZh": [
+      "解放了奴隸",
+      "解放了邦聯（Confederacy）中的奴隸",
+      "解放了邦聯各州的奴隸",
+      "解放了大多數南方州的奴隸"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Gave women the right to vote",
+      "Declared independence from Britain",
+      "Created the Federal Reserve System"
+    ],
+    "distractorsZh": [
+      "賦予女性投票權",
+      "宣告脫離英國獨立",
+      "成立聯邦準備制度"
+    ]
+  },
+  {
+    "id": 96,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "1800S",
+    "questionEn": "What U.S. war ended slavery?",
+    "questionZh": "哪一場美國戰爭結束了奴隸制度？",
+    "answersEn": [
+      "The Civil War"
+    ],
+    "answersZh": [
+      "美國內戰／南北戰爭（The Civil War）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["The American Revolution", "World War I", "Mexican-American War"],
+    "distractorsZh": ["美國獨立戰爭", "第一次世界大戰", "美墨戰爭"]
+  },
+  {
+    "id": 97,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "1800S",
+    "questionEn": "What amendment says all persons born or naturalized in the United States, and subject to the jurisdiction thereof, are U.S. citizens?",
+    "questionZh": "哪一條憲法修正案規定：凡在美國出生或歸化入籍並受美國管轄者，均為美國公民？",
+    "answersEn": [
+      "14th Amendment"
+    ],
+    "answersZh": [
+      "第 14 條修正案（14th Amendment）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["1st Amendment", "19th Amendment", "22nd Amendment"],
+    "distractorsZh": ["第 1 條修正案", "第 19 條修正案", "第 22 條修正案"]
+  },
+  {
+    "id": 98,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "1800S",
+    "questionEn": "When did all men get the right to vote?",
+    "questionZh": "所有男性是在何時獲得投票權的？",
+    "answersEn": [
+      "After the Civil War",
+      "During Reconstruction",
+      "(With the) 15th Amendment",
+      "1870"
+    ],
+    "answersZh": [
+      "內戰之後",
+      "重建時期（Reconstruction）期間",
+      "透過第 15 條修正案",
+      "1870 年"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["1776", "1920", "With the 19th Amendment"],
+    "distractorsZh": ["1776 年", "1920 年", "透過第 19 條修正案"]
+  },
+  {
+    "id": 99,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "1800S",
+    "questionEn": "Name one leader of the women's rights movement in the 1800s.",
+    "questionZh": "說出 1800 年代婦女權利運動的一位領袖。",
+    "answersEn": [
+      "Susan B. Anthony",
+      "Elizabeth Cady Stanton",
+      "Sojourner Truth",
+      "Harriet Tubman",
+      "Lucretia Mott",
+      "Lucy Stone"
+    ],
+    "answersZh": [
+      "蘇珊·B·安東尼（Susan B. Anthony）",
+      "伊莉莎白·凱迪·斯坦頓（Elizabeth Cady Stanton）",
+      "索傑納·特魯斯（Sojourner Truth）",
+      "哈莉特·塔布曼（Harriet Tubman）",
+      "盧克麗霞·莫特（Lucretia Mott）",
+      "露西·史東（Lucy Stone）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Alexander Hamilton", "Dwight Eisenhower", "Franklin Roosevelt"],
+    "distractorsZh": ["亞歷山大·漢密爾頓", "德懷特·艾森豪", "富蘭克林·羅斯福"]
+  },
+  {
+    "id": 100,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "Name one war fought by the United States in the 1900s.",
+    "questionZh": "說出美國在 1900 年代（20 世紀）打過的一場戰爭。",
+    "answersEn": [
+      "World War I",
+      "World War II",
+      "Korean War",
+      "Vietnam War",
+      "(Persian) Gulf War"
+    ],
+    "answersZh": [
+      "第一次世界大戰",
+      "第二次世界大戰",
+      "韓戰",
+      "越戰",
+      "（波斯）灣戰爭"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["The Civil War", "War of 1812", "American Revolution"],
+    "distractorsZh": ["美國內戰", "1812 年戰爭", "美國獨立戰爭"]
+  },
+  {
+    "id": 101,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "Why did the United States enter World War I?",
+    "questionZh": "美國為什麼加入第一次世界大戰？",
+    "answersEn": [
+      "Because Germany attacked U.S. (civilian) ships",
+      "To support the Allied Powers (England, France, Italy, and Russia)",
+      "To oppose the Central Powers (Germany, Austria-Hungary, the Ottoman Empire, and Bulgaria)"
+    ],
+    "answersZh": [
+      "因為德國攻擊美國（民用）船隻",
+      "為了支持協約國（英國、法國、義大利和俄國）",
+      "為了對抗同盟國（德國、奧匈帝國、鄂圖曼帝國和保加利亞）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Because Japan bombed Pearl Harbor",
+      "To force Iraq out of Kuwait",
+      "To stop the spread of communism in Korea"
+    ],
+    "distractorsZh": [
+      "因為日本轟炸珍珠港",
+      "為了迫使伊拉克撤出科威特",
+      "為了阻止共產主義在韓國擴張"
+    ]
+  },
+  {
+    "id": 102,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "When did all women get the right to vote?",
+    "questionZh": "所有女性是在何時獲得投票權的？",
+    "answersEn": [
+      "1920",
+      "After World War I",
+      "(With the) 19th Amendment"
+    ],
+    "answersZh": [
+      "1920 年",
+      "第一次世界大戰之後",
+      "透過第 19 條修正案"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["1870", "1787", "After World War II"],
+    "distractorsZh": ["1870 年", "1787 年", "第二次世界大戰之後"]
+  },
+  {
+    "id": 103,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "What was the Great Depression?",
+    "questionZh": "什麼是經濟大蕭條（Great Depression）？",
+    "answersEn": [
+      "Longest economic recession in modern history"
+    ],
+    "answersZh": [
+      "現代史上持續最久的經濟衰退"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "A major battle in World War I",
+      "A peace treaty between Britain and the U.S.",
+      "The expansion of western states in the 1800s"
+    ],
+    "distractorsZh": [
+      "第一次世界大戰的一場重要戰役",
+      "英國與美國之間的和平條約",
+      "1800 年代西部各州的擴張"
+    ]
+  },
+  {
+    "id": 104,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "When did the Great Depression start?",
+    "questionZh": "經濟大蕭條是什麼時候開始的？",
+    "answersEn": [
+      "The Great Crash (1929)",
+      "Stock market crash of 1929"
+    ],
+    "answersZh": [
+      "大崩盤（1929 年）",
+      "1929 年股市崩盤"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["1914", "1941", "2001"],
+    "distractorsZh": ["1914 年", "1941 年", "2001 年"]
+  },
+  {
+    "id": 105,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "Who was president during the Great Depression and World War II?",
+    "questionZh": "經濟大蕭條與第二次世界大戰期間，美國總統是誰？",
+    "answersEn": [
+      "(Franklin) Roosevelt"
+    ],
+    "answersZh": [
+      "（富蘭克林·）羅斯福（Franklin Roosevelt）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Dwight Eisenhower", "Abraham Lincoln", "Woodrow Wilson"],
+    "distractorsZh": ["德懷特·艾森豪", "亞伯拉罕·林肯", "伍德羅·威爾遜"]
+  },
+  {
+    "id": 106,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "Why did the United States enter World War II?",
+    "questionZh": "美國為什麼加入第二次世界大戰？",
+    "answersEn": [
+      "(Bombing of) Pearl Harbor",
+      "Japanese attacked Pearl Harbor",
+      "To support the Allied Powers (England, France, and Russia)",
+      "To oppose the Axis Powers (Germany, Italy, and Japan)"
+    ],
+    "answersZh": [
+      "珍珠港（轟炸）事件",
+      "日本襲擊珍珠港",
+      "為了支持同盟國（英國、法國和俄國）",
+      "為了對抗軸心國（德國、義大利和日本）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Because Iraq invaded Kuwait",
+      "Because of the Boston Tea Party",
+      "To pass the 19th Amendment"
+    ],
+    "distractorsZh": [
+      "因為伊拉克入侵科威特",
+      "因為波士頓茶黨事件",
+      "為了通過第 19 條修正案"
+    ]
+  },
+  {
+    "id": 107,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "Dwight Eisenhower is famous for many things. Name one.",
+    "questionZh": "德懷特·艾森豪以許多事蹟聞名，請說出其中一件。",
+    "answersEn": [
+      "General during World War II",
+      "President at the end of (during) the Korean War",
+      "34th president of the United States",
+      "Signed the Federal-Aid Highway Act of 1956 (Created the Interstate System)"
+    ],
+    "answersZh": [
+      "第二次世界大戰期間的將軍",
+      "韓戰結束／期間的總統",
+      "美國第 34 任總統",
+      "簽署 1956 年聯邦援助公路法案（建立州際公路系統）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["16th president during the Civil War", "Wrote the Federalist Papers", "General of the Continental Army"],
+    "distractorsZh": ["內戰時期第 16 任總統", "撰寫《聯邦黨人文集》", "大陸軍總司令"]
+  },
+  {
+    "id": 108,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "Who was the United States' main rival during the Cold War?",
+    "questionZh": "冷戰期間，美國的主要對手是誰？",
+    "answersEn": [
+      "Soviet Union",
+      "USSR",
+      "Russia"
+    ],
+    "answersZh": [
+      "蘇聯（Soviet Union）",
+      "蘇維埃社會主義共和國聯盟（USSR）",
+      "俄國（Russia）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Great Britain", "France", "Canada"],
+    "distractorsZh": ["英國", "法國", "加拿大"]
+  },
+  {
+    "id": 109,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "During the Cold War, what was one main concern of the United States?",
+    "questionZh": "冷戰期間，美國最主要關切的問題之一是什麼？",
+    "answersEn": [
+      "Communism",
+      "Nuclear war"
+    ],
+    "answersZh": [
+      "共產主義（Communism）",
+      "核子戰爭（Nuclear war）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["British colonial taxation", "Passage of the Bill of Rights", "The Louisiana Purchase"],
+    "distractorsZh": ["英國殖民稅賦", "權利法案的通過", "路易斯安那購地"]
+  },
+  {
+    "id": 110,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "Why did the United States enter the Korean War?",
+    "questionZh": "美國為什麼加入韓戰？",
+    "answersEn": [
+      "To stop the spread of communism"
+    ],
+    "answersZh": [
+      "為了阻止共產主義的擴張"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["To gain oil fields in Kuwait", "To defeat the British Empire", "To abolish slavery"],
+    "distractorsZh": ["為了取得科威特油田", "為了擊敗大英帝國", "為了廢除奴隸制度"]
+  },
+  {
+    "id": 111,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "Why did the United States enter the Vietnam War?",
+    "questionZh": "美國為什麼加入越戰？",
+    "answersEn": [
+      "To stop the spread of communism"
+    ],
+    "answersZh": [
+      "為了阻止共產主義的擴張"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["To avenge the attack on Pearl Harbor", "To purchase Alaska from Russia", "To force Iraq from Kuwait"],
+    "distractorsZh": ["為了報復珍珠港襲擊", "為了向俄國購買阿拉斯加", "為了迫使伊拉克撤出科威特"]
+  },
+  {
+    "id": 112,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "What did the civil rights movement do?",
+    "questionZh": "民權運動（civil rights movement）做了什麼？",
+    "answersEn": [
+      "Fought to end racial discrimination"
+    ],
+    "answersZh": [
+      "為終結種族歧視而奮鬥"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Established the Electoral College",
+      "Created the Interstate Highway System",
+      "Declared war on Germany"
+    ],
+    "distractorsZh": [
+      "建立選舉人團制度",
+      "興建州際公路系統",
+      "對德國宣戰"
+    ]
+  },
+  {
+    "id": 113,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "Martin Luther King, Jr. is famous for many things. Name one.",
+    "questionZh": "小馬丁·路德·金恩以許多事蹟聞名，請說出其中一件。",
+    "answersEn": [
+      "Fought for civil rights",
+      "Worked for equality for all Americans",
+      "Worked to ensure that people would “not be judged by the color of their skin, but by the content of their character”"
+    ],
+    "answersZh": [
+      "為民權而奮鬥",
+      "為全體美國人的平等而努力",
+      "致力於讓人們「不因膚色，而因品格內涵受到評判」"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": ["First President of the United States", "Signed the Federal-Aid Highway Act", "Wrote the Declaration of Independence"],
+    "distractorsZh": ["美國第一任總統", "簽署聯邦援助公路法案", "撰寫《獨立宣言》"]
+  },
+  {
+    "id": 114,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "Why did the United States enter the Persian Gulf War?",
+    "questionZh": "美國為什麼加入波斯灣戰爭？",
+    "answersEn": [
+      "To force the Iraqi military from Kuwait"
+    ],
+    "answersZh": [
+      "為了迫使伊拉克軍隊撤出科威特"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "To stop communism in Vietnam",
+      "To respond to German attacks on ships",
+      "To preserve the Union during the Civil War"
+    ],
+    "distractorsZh": [
+      "為了阻止越南共產主義擴張",
+      "為了回應德國襲擊船隻",
+      "為了在內戰期間維護聯邦統一"
+    ]
+  },
+  {
+    "id": 115,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "What major event happened on September 11, 2001 in the United States?",
+    "questionZh": "2001 年 9 月 11 日在美國發生了什麼重大事件？",
+    "answersEn": [
+      "Terrorists attacked the United States",
+      "Terrorists took over two planes and crashed them into the World Trade Center in New York City",
+      "Terrorists took over a plane and crashed into the Pentagon in Arlington, Virginia",
+      "Terrorists took over a plane originally aimed at Washington, D.C., and crashed in a field in Pennsylvania"
+    ],
+    "answersZh": [
+      "恐怖分子襲擊美國",
+      "恐怖分子劫持兩架飛機撞擊紐約市世界貿易中心",
+      "恐怖分子劫持一架飛機撞擊維吉尼亞州阿靈頓五角大廈",
+      "恐怖分子劫持一架原定飛往華盛頓特區的飛機，最後墜毀於賓夕法尼亞州田野"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": [
+      "Japan attacked Pearl Harbor",
+      "The stock market crashed",
+      "The U.S. entered World War II"
+    ],
+    "distractorsZh": [
+      "日本襲擊珍珠港",
+      "股市發生大崩盤",
+      "美國加入第二次世界大戰"
+    ]
+  },
+  {
+    "id": 116,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "Name one U.S. military conflict after the September 11, 2001 attacks.",
+    "questionZh": "說出 2001 年 9 月 11 日襲擊事件後美國參與的一場軍事衝突。",
+    "answersEn": [
+      "(Global) War on Terror",
+      "War in Afghanistan",
+      "War in Iraq"
+    ],
+    "answersZh": [
+      "（全球）反恐戰爭",
+      "阿富汗戰爭",
+      "伊拉克戰爭"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Korean War", "Vietnam War", "Spanish-American War"],
+    "distractorsZh": ["韓戰", "越戰", "美西戰爭"]
+  },
+  {
+    "id": 117,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "Name one American Indian tribe in the United States.",
+    "questionZh": "說出美國境內的一個美洲原住民部落。",
+    "answersEn": [
+      "Apache",
+      "Blackfeet",
+      "Cayuga",
+      "Cherokee",
+      "Cheyenne",
+      "Chippewa",
+      "Choctaw",
+      "Creek",
+      "Crow",
+      "Hopi",
+      "Huron",
+      "Inupiat",
+      "Lakota",
+      "Mohawk",
+      "Mohegan",
+      "Navajo",
+      "Oneida",
+      "Onondaga",
+      "Pueblo",
+      "Seminole",
+      "Seneca",
+      "Shawnee",
+      "Sioux",
+      "Teton",
+      "Tuscarora"
+    ],
+    "answersZh": [
+      "阿帕契族（Apache）",
+      "黑腳族（Blackfeet）",
+      "卡尤加族（Cayuga）",
+      "切羅基族（Cherokee）",
+      "夏延族（Cheyenne）",
+      "齊佩瓦族（Chippewa）",
+      "喬克托族（Choctaw）",
+      "克里克族（Creek）",
+      "克羅族（Crow）",
+      "霍皮族（Hopi）",
+      "休倫族（Huron）",
+      "伊努皮特族（Inupiat）",
+      "拉科塔族（Lakota）",
+      "莫霍克族（Mohawk）",
+      "莫希干族（Mohegan）",
+      "納瓦霍族（Navajo）",
+      "奧奈達族（Oneida）",
+      "奧農達加族（Onondaga）",
+      "普韋布洛族（Pueblo）",
+      "塞米諾爾族（Seminole）",
+      "塞內卡族（Seneca）",
+      "肖尼族（Shawnee）",
+      "蘇族（Sioux）",
+      "提頓族（Teton）",
+      "塔斯卡羅拉族（Tuscarora）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "noteEn": "For a complete list of tribes, please visit bia.gov.",
+    "noteZh": "如需完整的聯邦承認部落清單，請瀏覽 bia.gov。",
+    "distractorsEn": ["Maya", "Inca", "Aztec"],
+    "distractorsZh": ["馬雅族（Maya）", "印加族（Inca）", "阿茲特克族（Aztec）"]
+  },
+  {
+    "id": 118,
+    "section": "AMERICAN_HISTORY",
+    "subcategory": "RECENT_AMERICAN_HISTORY",
+    "questionEn": "Name one example of an American innovation.",
+    "questionZh": "說出美國創新發明的一個例子。",
+    "answersEn": [
+      "Light bulb",
+      "Automobile (cars, internal combustion engine)",
+      "Skyscrapers",
+      "Airplane",
+      "Assembly line",
+      "Landing on the moon",
+      "Integrated circuit (IC)"
+    ],
+    "answersZh": [
+      "電燈泡",
+      "汽車（內燃機）",
+      "摩天大樓",
+      "飛機",
+      "裝配線（流水線）",
+      "登月",
+      "積體電路（IC）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Printing press (Gutenberg)", "Magnetic compass", "Gunpowder"],
+    "distractorsZh": ["古騰堡印刷機", "指南針", "火藥"]
+  },
+  {
+    "id": 119,
+    "section": "SYMBOLS_AND_HOLIDAYS",
+    "subcategory": "SYMBOLS",
+    "questionEn": "What is the capital of the United States?",
+    "questionZh": "美國的首都是哪裡？",
+    "answersEn": [
+      "Washington, D.C."
+    ],
+    "answersZh": [
+      "華盛頓特區（Washington, D.C.）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["New York City", "Philadelphia", "Boston"],
+    "distractorsZh": ["紐約市", "費城", "波士頓"]
+  },
+  {
+    "id": 120,
+    "section": "SYMBOLS_AND_HOLIDAYS",
+    "subcategory": "SYMBOLS",
+    "questionEn": "Where is the Statue of Liberty?",
+    "questionZh": "自由女神像在哪裡？",
+    "answersEn": [
+      "New York (Harbor)",
+      "Liberty Island"
+    ],
+    "answersZh": [
+      "紐約（港）",
+      "自由島（Liberty Island）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "noteEn": "Also acceptable are New Jersey, near New York City, and on the Hudson (River).",
+    "noteZh": "亦可回答：紐澤西州（New Jersey）、紐約市附近（near New York City）、哈德遜河上（on the Hudson River）。",
+    "distractorsEn": ["Boston Harbor", "San Francisco Bay", "Washington, D.C."],
+    "distractorsZh": ["波士頓港", "舊金山灣", "華盛頓特區"]
+  },
+  {
+    "id": 121,
+    "section": "SYMBOLS_AND_HOLIDAYS",
+    "subcategory": "SYMBOLS",
+    "questionEn": "Why does the flag have 13 stripes?",
+    "questionZh": "為什麼美國國旗有 13 條條紋？",
+    "answersEn": [
+      "(Because there were) 13 original colonies",
+      "(Because the stripes) represent the original colonies"
+    ],
+    "answersZh": [
+      "（因為最初有）13 個原始殖民地",
+      "（因為條紋）代表最初的殖民地"
+    ],
+    "requiredCount": 1,
+    "is6520": true,
+    "distractorsEn": [
+      "Because there are 13 Supreme Court justices",
+      "Because the Constitution has 13 amendments",
+      "Because 13 presidents signed the Declaration"
+    ],
+    "distractorsZh": [
+      "因為有 13 位最高法院大法官",
+      "因為憲法有 13 條修正案",
+      "因為有 13 位總統簽署獨立宣言"
+    ]
+  },
+  {
+    "id": 122,
+    "section": "SYMBOLS_AND_HOLIDAYS",
+    "subcategory": "SYMBOLS",
+    "questionEn": "Why does the flag have 50 stars?",
+    "questionZh": "為什麼美國國旗有 50 顆星星？",
+    "answersEn": [
+      "(Because there is) one star for each state",
+      "(Because) each star represents a state",
+      "(Because there are) 50 states"
+    ],
+    "answersZh": [
+      "（因為）每一個州代表一顆星",
+      "（因為）每顆星星代表一個州",
+      "（因為有）50 個州"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "Because there are 50 senators",
+      "Because the Constitution has 50 articles",
+      "Because there are 50 national holidays"
+    ],
+    "distractorsZh": [
+      "因為有 50 位聯邦參議員",
+      "因為憲法有 50 條正文",
+      "因為有 50 個國定假日"
+    ]
+  },
+  {
+    "id": 123,
+    "section": "SYMBOLS_AND_HOLIDAYS",
+    "subcategory": "SYMBOLS",
+    "questionEn": "What is the name of the national anthem?",
+    "questionZh": "美國國歌的名稱是什麼？",
+    "answersEn": [
+      "The Star-Spangled Banner"
+    ],
+    "answersZh": [
+      "星條旗之歌（The Star-Spangled Banner）"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["America the Beautiful", "God Bless America", "My Country, 'Tis of Thee"],
+    "distractorsZh": ["美麗的美國", "天佑美國", "我的國家，獻給你"]
+  },
+  {
+    "id": 124,
+    "section": "SYMBOLS_AND_HOLIDAYS",
+    "subcategory": "SYMBOLS",
+    "questionEn": "The Nation's first motto was “E Pluribus Unum.” What does that mean?",
+    "questionZh": "美國的第一個格言是「E Pluribus Unum」，這是什麼意思？",
+    "answersEn": [
+      "Out of many, one",
+      "We all become one"
+    ],
+    "answersZh": [
+      "合眾為一（Out of many, one）",
+      "我們合而為一"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": ["Liberty and justice for all", "Give me liberty or give me death", "No taxation without representation"],
+    "distractorsZh": ["自由與正義屬於所有人", "不自由，毋寧死", "無代表不納稅"]
+  },
+  {
+    "id": 125,
+    "section": "SYMBOLS_AND_HOLIDAYS",
+    "subcategory": "HOLIDAYS",
+    "questionEn": "What is Independence Day?",
+    "questionZh": "什麼是獨立紀念日（Independence Day）？",
+    "answersEn": [
+      "A holiday to celebrate U.S. independence (from Britain)",
+      "The country's birthday"
+    ],
+    "answersZh": [
+      "慶祝美國（脫離英國）獨立的節日",
+      "美國的生日"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "A holiday honoring soldiers who died in service",
+      "A holiday honoring all military veterans",
+      "A holiday celebrating the end of the Civil War"
+    ],
+    "distractorsZh": [
+      "紀念在服役中犧牲軍人的節日",
+      "向所有退伍軍人致敬的節日",
+      "慶祝美國內戰結束的節日"
+    ]
+  },
+  {
+    "id": 126,
+    "section": "SYMBOLS_AND_HOLIDAYS",
+    "subcategory": "HOLIDAYS",
+    "questionEn": "Name three national U.S. holidays.",
+    "questionZh": "說出三個美國國定假日。",
+    "answersEn": [
+      "New Year's Day",
+      "Martin Luther King, Jr. Day",
+      "Presidents Day (Washington's Birthday)",
+      "Memorial Day",
+      "Juneteenth",
+      "Independence Day",
+      "Labor Day",
+      "Columbus Day",
+      "Veterans Day",
+      "Thanksgiving Day",
+      "Christmas Day"
+    ],
+    "answersZh": [
+      "元旦（New Year's Day）",
+      "馬丁·路德·金恩紀念日",
+      "總統日（華盛頓誕辰）",
+      "陣亡將士紀念日（Memorial Day）",
+      "六月節（Juneteenth）",
+      "獨立紀念日（Independence Day）",
+      "勞動節（Labor Day）",
+      "哥倫布日（Columbus Day）",
+      "退伍軍人節（Veterans Day）",
+      "感恩節（Thanksgiving Day）",
+      "聖誕節（Christmas Day）"
+    ],
+    "requiredCount": 3,
+    "is6520": true,
+    "distractorsEn": [
+      "Halloween, Valentine's Day, and Easter",
+      "Mother's Day, Father's Day, and Flag Day",
+      "St. Patrick's Day, Groundhog Day, and April Fools' Day"
+    ],
+    "distractorsZh": [
+      "萬聖節、情人節與復活節",
+      "母親節、父親節與國旗日",
+      "聖派翠克節、土撥鼠日與愚人節"
+    ]
+  },
+  {
+    "id": 127,
+    "section": "SYMBOLS_AND_HOLIDAYS",
+    "subcategory": "HOLIDAYS",
+    "questionEn": "What is Memorial Day?",
+    "questionZh": "什麼是陣亡將士紀念日（Memorial Day）？",
+    "answersEn": [
+      "A holiday to honor soldiers who died in military service"
+    ],
+    "answersZh": [
+      "紀念在服役期間犧牲軍人的節日"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "A holiday honoring all living workers",
+      "The country's birthday on July 4",
+      "A holiday celebrating the U.S. Constitution"
+    ],
+    "distractorsZh": [
+      "向所有在職勞工致敬的節日",
+      "7 月 4 日的國家生日",
+      "慶祝美國憲法頒布的節日"
+    ]
+  },
+  {
+    "id": 128,
+    "section": "SYMBOLS_AND_HOLIDAYS",
+    "subcategory": "HOLIDAYS",
+    "questionEn": "What is Veterans Day?",
+    "questionZh": "什麼是退伍軍人節（Veterans Day）？",
+    "answersEn": [
+      "A holiday to honor people in the (U.S.) military",
+      "A holiday to honor people who have served (in the U.S. military)"
+    ],
+    "answersZh": [
+      "向（美國）現役軍人致敬的節日",
+      "向曾在（美國軍隊）服役者致敬的節日"
+    ],
+    "requiredCount": 1,
+    "is6520": false,
+    "distractorsEn": [
+      "A holiday to celebrate the country's birthday",
+      "A holiday honoring presidents only",
+      "A holiday marking the first Thanksgiving harvest"
+    ],
+    "distractorsZh": [
+      "慶祝國家生日的節日",
+      "僅向歷任總統致敬的節日",
+      "紀念首次感恩節豐收的節日"
+    ]
+  }
+]
