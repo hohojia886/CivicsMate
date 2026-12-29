@@ -2,6 +2,8 @@
 
 **CivicsMate** 是一個專為 **USCIS 最新 2025 版美國入籍公民考試（M-1778, 09/25）** 與官方英文讀寫測驗設計的純前端互動網站。適應手機與電腦介面，支援 PWA 離線使用，並可透過 GitHub Actions 直接部署到 GitHub Pages。
 
+**線上網站**：https://hohojia886.github.io/CivicsMate/
+
 ## 核心特色
 
 - **最新 2025 官方 128 題公民題庫（含 65/20 特別考題）**
@@ -15,7 +17,7 @@
   - 收錄 USCIS 官方 Reading / Writing 字彙表（8 大分類，點字發音）與 70+ 句官方字彙練習句。
   - 完整還原官方「最多考 3 句、答對 1 句即通過」規則，並提供聽寫逐字差異比對（支援 `50`/`fifty`、`100`/`one hundred` 互通）。
 - **動態官員與各州資料（預設紐約州 New York）**
-  - 內建驗證至 `2026-12-29` 的聯邦官員與全美 **50 州＋DC＋5 屬地** 資料，預設套用 **紐約州（Albany、Kathy Hochul、Chuck Schumer、Kirsten Gillibrand）**，可隨時一鍵切換其他州別。
+  - 內建驗證至 `2026-12-29` 的聯邦官員與全美 **50 州＋DC＋5 屬地** 資料，預設套用 **紐約州（Albany、Kathy Hochul、Chuck Schumer、Kirsten Gillibrand、Grace Meng）**，可隨時一鍵切換其他州別。
   - 支援填寫自訂聯邦眾議員及手動覆寫任何聯邦／州官員姓名，並附上 USCIS、Senate、House 與 USA.gov 官方查核連結。
 - **本機儲存（Client 端）與 JSON 備份**
   - 學習熟練度、自動錯題本、收藏書籤與模擬考紀錄皆儲存在瀏覽器本機 `localStorage`（不會上傳任何伺服器），並支援 **JSON 匯出／匯入**跨裝置備份。
